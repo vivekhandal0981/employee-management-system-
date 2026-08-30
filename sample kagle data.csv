@@ -1,0 +1,1002 @@
+Employee_ID,Name,Age,Gender,City,Education,Department,Job_Title,Join_Date,Years_at_Company,Salary_INR,Performance_Rating,Leaves_Taken,Employment_Status
+EMP0001,Arjun Rao,36,Male,Hyderabad,Master's,Marketing,Content Strategist,05-04-2023,1,,Excellent,1,Resigned
+EMP0002,Sanjay Rajan,48,Male,Pune,Master's,Operations,Logistics Coordinator,14-01-2020,4,72900.0,Excellent,13,Active
+EMP0003,Divya Sharma,44,Female,Chennai,PhD,HR,HR Executive,08-10-2021,3,49100.0,Poor,29,Resigned
+EMP0004,Nithya Rajan,24,Female,Hyderabad,Master's,Operations,Operations Analyst,02-09-2023,1,49600.0,Good,8,Active
+EMP0005,Rajesh Iyer,26,Male,Hyderabad,Master's,Sales,Account Manager,27-12-2020,4,86800.0,Good,8,Active
+EMP0006,Nikhil Iyer,36,Male,Delhi,Bachelor's,Customer Support,Support Agent,16-07-2018,6,57600.0,Excellent,28,Active
+EMP0007,Lakshmi Menon,31,Female,Delhi,PhD,Operations,Operations Manager,25-07-2016,8,59400.0,Average,13,Terminated
+EMP0008,Rahul Singh,25,Male,Chennai,Bachelor's,HR,HR Executive,18-09-2016,8,77700.0,Poor,12,Resigned
+EMP0009,Shreya Bose,39,Female,Chennai,PhD,Engineering,Software Engineer,01-04-2016,8,99600.0,Good,30,Active
+EMP0010,Sanjay Menon,54,Male,Bangalore,Master's,Engineering,DevOps Engineer,18-09-2016,8,,Excellent,15,Resigned
+EMP0011,Ananya Kumar,27,Female,Pune,Diploma,Sales,Sales Executive,11-10-2015,9,113400.0,Good,15,Active
+EMP0012,Ananya Menon,41,Female,Mumbai,Diploma,Finance,Accountant,14-07-2022,2,91700.0,Poor,7,Active
+EMP0013,Deepak Rajan,25,Male,Mumbai,Master's,Engineering,Software Engineer,04-10-2015,9,64700.0,Excellent,8,Resigned
+EMP0014,Pradeep Menon,37,Male,Hyderabad,Diploma,Finance,Auditor,26-07-2019,5,68400.0,Excellent,11,Terminated
+EMP0015,Nikhil Pillai,25,Male,Mumbai,Diploma,Operations,Operations Analyst,02-03-2023,1,53000.0,Good,17,Active
+EMP0016,Pooja Rajan,50,Female,Hyderabad,Bachelor's,Customer Support,Support Agent,27-07-2015,9,32200.0,Good,15,Active
+EMP0017,Rahul Reddy,38,Male,Mumbai,Diploma,Engineering,QA Engineer,14-03-2018,6,117000.0,Poor,9,Active
+EMP0018,Pradeep Iyer,52,Male,Delhi,Master's,Engineering,Software Engineer,21-08-2015,9,122500.0,Good,2,Active
+EMP0019,Siddharth Das,27,Male,Mumbai,Diploma,Sales,Sales Executive,16-05-2022,2,76600.0,Average,21,Active
+EMP0020,Sneha Pillai,51,Female,Delhi,PhD,Operations,Operations Manager,07-06-2023,1,35300.0,Poor,3,Resigned
+EMP0021,Sneha Menon,37,Female,Kolkata,PhD,Marketing,Marketing Analyst,13-03-2018,6,53700.0,Average,20,Resigned
+EMP0022,Bhavana Pillai,38,Female,Bangalore,Bachelor's,Engineering,Senior Engineer,14-03-2016,8,160400.0,Good,19,Active
+EMP0023,Shreya Mehta,27,Female,Pune,Diploma,Marketing,Marketing Analyst,07-02-2018,6,40900.0,Average,8,Active
+EMP0024,Shreya Kumar,31,Female,Mumbai,Bachelor's,Engineering,Software Engineer,21-02-2019,5,134500.0,Good,1,Active
+EMP0025,Siddharth Iyer,28,Male,Kolkata,PhD,Sales,Sales Manager,01-10-2023,1,73000.0,Good,5,Active
+EMP0026,Priya Patel,48,Female,Kolkata,Master's,Operations,Operations Manager,28-12-2017,7,54000.0,Excellent,1,Active
+EMP0027,Meera Nair,36,Female,Kolkata,Bachelor's,Customer Support,Support Agent,27-05-2022,2,40300.0,Average,2,Active
+EMP0028,Sowmya Bose,23,Female,Chennai,Bachelor's,Finance,Finance Manager,05-12-2017,7,75200.0,Average,19,Active
+EMP0029,Lakshmi Das,46,Female,Delhi,Master's,Finance,Financial Analyst,09-11-2017,7,59500.0,Poor,29,Active
+EMP0030,Rajesh Reddy,42,Male,Hyderabad,Bachelor's,Engineering,DevOps Engineer,27-01-2023,1,90900.0,Average,10,Terminated
+EMP0031,Karthik Reddy,33,Male,Mumbai,PhD,Operations,Operations Manager,22-07-2019,5,68400.0,Average,13,Active
+EMP0032,Pooja Mehta,54,Female,Delhi,Diploma,HR,Recruiter,26-11-2023,1,79100.0,Excellent,21,Active
+EMP0033,Nikhil Nair,31,Male,Hyderabad,Bachelor's,Sales,Sales Manager,09-07-2015,9,64300.0,Excellent,28,Active
+EMP0034,Pooja Reddy,22,Female,Delhi,Bachelor's,Sales,Sales Manager,24-09-2023,1,63800.0,Good,14,Terminated
+EMP0035,Manoj Patel,55,Male,Hyderabad,PhD,Customer Support,Support Lead,21-06-2023,1,55800.0,Poor,28,Resigned
+EMP0036,Kavya Verma,55,Female,Pune,Diploma,Sales,Account Manager,11-01-2022,2,52800.0,Poor,9,Active
+EMP0037,Rahul Patel,31,Male,Hyderabad,Master's,Sales,Business Development Rep,21-09-2015,9,74200.0,Average,13,Resigned
+EMP0038,Bhavana Verma,46,Female,Delhi,Diploma,Finance,Financial Analyst,25-01-2015,9,96100.0,Poor,23,Active
+EMP0039,Manoj Rajan,53,Male,Mumbai,Bachelor's,Marketing,Marketing Manager,12-05-2019,5,66400.0,Poor,26,Terminated
+EMP0040,Siddharth Reddy,27,Male,Hyderabad,Diploma,Finance,Financial Analyst,09-07-2016,8,107500.0,Excellent,10,Active
+EMP0041,Kavya Verma,38,Female,Mumbai,Bachelor's,Customer Support,Support Lead,10-04-2020,4,32700.0,Excellent,20,Active
+EMP0042,Amit Kumar,23,Male,Mumbai,Master's,Sales,Sales Manager,04-09-2017,7,53600.0,Excellent,14,Resigned
+EMP0043,Deepak Das,29,Male,Delhi,Master's,Operations,Logistics Coordinator,28-06-2018,6,47200.0,Excellent,21,Active
+EMP0044,Vikram Das,37,Male,Kolkata,Bachelor's,Operations,Logistics Coordinator,26-10-2022,2,82900.0,Excellent,1,Resigned
+EMP0045,Divya Singh,22,Female,Kolkata,Diploma,Operations,Operations Manager,30-06-2020,4,42500.0,Average,14,Terminated
+EMP0046,Nithya Verma,51,Female,Bangalore,Diploma,Finance,Auditor,14-03-2023,1,76300.0,Good,28,Active
+EMP0047,Meera Kumar,33,Female,Delhi,Diploma,HR,HR Manager,18-05-2017,7,60500.0,Average,22,Active
+EMP0048,Vikram Rajan,53,Male,Kolkata,Master's,Operations,Operations Manager,29-09-2022,2,64800.0,Poor,0,Active
+EMP0049,Suresh Pillai,52,Male,Bangalore,PhD,Finance,Finance Manager,09-10-2019,5,89500.0,Poor,8,Active
+EMP0050,Divya Rao,34,Female,Kolkata,Master's,Finance,Accountant,14-04-2023,1,104500.0,Average,6,Active
+EMP0051,Priya Rao,39,Female,Kolkata,Bachelor's,Finance,Accountant,12-08-2015,9,95600.0,Good,24,Terminated
+EMP0052,Pooja Mehta,33,Female,Hyderabad,Bachelor's,HR,HR Manager,31-10-2017,7,66400.0,Excellent,2,Active
+EMP0053,Rahul Verma,27,Male,Hyderabad,Master's,Finance,Finance Manager,30-04-2016,8,108500.0,Good,14,Resigned
+EMP0054,Kavya Das,28,Female,Mumbai,Master's,Finance,Financial Analyst,06-01-2022,2,69700.0,Excellent,5,Active
+EMP0055,Pooja Rao,40,Female,Kolkata,Bachelor's,Finance,Auditor,06-08-2017,7,91400.0,Average,14,Terminated
+EMP0056,Revathi Verma,34,Female,Kolkata,Diploma,Operations,Logistics Coordinator,15-04-2016,8,73400.0,Good,4,Active
+EMP0057,Nithya Rao,40,Female,Hyderabad,Diploma,Customer Support,Customer Success Manager,24-05-2016,8,71000.0,Average,30,Terminated
+EMP0058,Divya Das,42,Female,Kolkata,PhD,Engineering,QA Engineer,16-04-2015,9,70700.0,Excellent,8,Terminated
+EMP0059,Manoj Singh,39,Male,Hyderabad,Master's,Operations,Operations Manager,25-07-2021,3,64000.0,Poor,11,Active
+EMP0060,Ravi Patel,53,Male,Chennai,PhD,Marketing,Marketing Manager,06-06-2022,2,64500.0,Excellent,10,Active
+EMP0061,Saranya Singh,51,Female,Kolkata,Diploma,Customer Support,Support Agent,11-08-2015,9,51300.0,Average,15,Resigned
+EMP0062,Suresh Singh,50,Male,Mumbai,Diploma,Sales,Account Manager,12-05-2016,8,51200.0,Good,9,Terminated
+EMP0063,Karthik Bose,29,Male,Kolkata,Master's,Engineering,QA Engineer,03-08-2020,4,148300.0,Average,15,Active
+EMP0064,Arun Rajan,26,Male,Bangalore,PhD,Finance,Accountant,31-08-2023,1,95600.0,Average,23,Active
+EMP0065,Saranya Patel,44,Female,Bangalore,PhD,HR,Payroll Specialist,10-03-2021,3,84800.0,Poor,27,Active
+EMP0066,Ananya Bose,24,Female,Pune,PhD,Customer Support,Support Lead,09-05-2023,1,57900.0,Poor,25,Active
+EMP0067,Priya Patel,28,Female,Mumbai,Diploma,Finance,Finance Manager,13-02-2016,8,120400.0,Excellent,13,Terminated
+EMP0068,Manoj Verma,47,Male,Pune,Bachelor's,Marketing,SEO Specialist,07-09-2018,6,102100.0,Poor,22,Active
+EMP0069,Deepak Sharma,36,Male,Mumbai,Bachelor's,Sales,Account Manager,13-11-2019,5,102600.0,Excellent,22,Active
+EMP0070,Revathi Kumar,45,Female,Pune,Diploma,Marketing,SEO Specialist,19-08-2016,8,63700.0,Poor,25,Resigned
+EMP0071,Nithya Pillai,31,Female,Pune,Master's,Sales,Business Development Rep,03-03-2020,4,80900.0,Poor,0,Active
+EMP0072,Sowmya Singh,50,Female,Bangalore,PhD,Sales,Sales Executive,03-08-2021,3,60000.0,Poor,14,Terminated
+EMP0073,Saranya Mehta,46,Female,Kolkata,PhD,Engineering,Senior Engineer,12-06-2021,3,94600.0,,21,Active
+EMP0074,Siddharth Das,40,Male,Mumbai,Master's,Operations,Operations Manager,22-10-2021,3,86200.0,Good,19,Terminated
+EMP0075,Nikhil Sharma,24,Male,Mumbai,PhD,Operations,Logistics Coordinator,05-11-2023,1,59500.0,Average,2,Terminated
+EMP0076,Sneha Rajan,55,Female,Kolkata,PhD,Sales,Account Manager,04-11-2016,8,63700.0,Average,10,Terminated
+EMP0077,Rahul Verma,45,Male,Chennai,Bachelor's,Sales,Business Development Rep,13-11-2023,1,61400.0,Average,14,Resigned
+EMP0078,Nithya Reddy,45,Female,Delhi,Bachelor's,Customer Support,Customer Success Manager,27-07-2022,2,43300.0,Excellent,10,Resigned
+EMP0079,Nikhil Bose,48,Male,Chennai,Bachelor's,HR,HR Manager,26-07-2016,8,37600.0,Average,3,Active
+EMP0080,Pooja Iyer,48,Female,Hyderabad,Master's,Operations,Logistics Coordinator,27-08-2019,5,76400.0,Poor,30,Resigned
+EMP0081,Ananya Mehta,45,Female,Hyderabad,Bachelor's,HR,Recruiter,09-09-2022,2,57300.0,Average,8,Active
+EMP0082,Divya Pillai,25,Female,Kolkata,PhD,Sales,Sales Executive,24-09-2017,7,105100.0,Good,24,Active
+EMP0083,Rajesh Verma,39,Male,Pune,Master's,Sales,Sales Executive,16-06-2016,8,,,27,Active
+EMP0084,Deepak Iyer,38,Male,Chennai,Bachelor's,Engineering,Senior Engineer,03-06-2016,8,158100.0,Excellent,15,Terminated
+EMP0085,Manoj Singh,55,Male,Kolkata,PhD,Sales,Sales Executive,20-02-2020,4,79400.0,Excellent,12,Active
+EMP0086,Divya Menon,31,Female,Delhi,Bachelor's,Engineering,DevOps Engineer,31-05-2016,8,100300.0,Average,16,Active
+EMP0087,Divya Verma,35,Female,Hyderabad,Diploma,Operations,Operations Analyst,24-01-2020,4,50400.0,Average,13,Active
+EMP0088,Sowmya Nair,52,Female,Chennai,Bachelor's,Marketing,Content Strategist,09-01-2016,8,94900.0,Excellent,23,Active
+EMP0089,Deepak Singh,29,Male,Delhi,Diploma,Finance,Finance Manager,19-12-2018,6,107300.0,Excellent,9,Active
+EMP0090,Rahul Pillai,28,Male,Mumbai,PhD,HR,Recruiter,28-03-2021,3,56300.0,Average,25,Resigned
+EMP0091,Deepak Menon,39,Male,Bangalore,Bachelor's,Operations,Logistics Coordinator,08-01-2017,7,61500.0,Average,0,Active
+EMP0092,Divya Patel,23,Female,Hyderabad,Bachelor's,Operations,Logistics Coordinator,15-05-2023,1,65700.0,Poor,10,Active
+EMP0093,Revathi Das,25,Female,Hyderabad,Master's,Finance,Financial Analyst,06-10-2016,8,61600.0,Excellent,21,Active
+EMP0094,Kavya Rajan,29,Female,Pune,PhD,Customer Support,Customer Success Manager,27-10-2019,5,37700.0,Poor,9,Resigned
+EMP0095,Arjun Rajan,30,Male,Pune,PhD,Marketing,Content Strategist,31-03-2018,6,61000.0,Excellent,13,Active
+EMP0096,Sanjay Singh,44,Male,Chennai,Bachelor's,Customer Support,Customer Success Manager,15-06-2019,5,34700.0,Excellent,27,Active
+EMP0097,Aishwarya Pillai,29,Female,Bangalore,Diploma,HR,HR Manager,27-03-2015,9,58900.0,Poor,2,Terminated
+EMP0098,Nithya Reddy,47,Female,Chennai,PhD,Finance,Financial Analyst,13-05-2023,1,85500.0,Average,16,Active
+EMP0099,Siddharth Verma,31,Male,Delhi,Master's,Marketing,SEO Specialist,26-02-2016,8,52800.0,Good,4,Active
+EMP0100,Amit Pillai,50,Male,Hyderabad,PhD,HR,Payroll Specialist,13-01-2022,2,52300.0,Poor,14,Active
+EMP0101,Rajesh Singh,51,Male,Pune,Diploma,Engineering,DevOps Engineer,04-06-2015,9,68800.0,Average,27,Active
+EMP0102,Pooja Das,50,Female,Hyderabad,Master's,Finance,Financial Analyst,09-08-2018,6,111500.0,Good,3,Active
+EMP0103,Sanjay Pillai,37,Male,Bangalore,Diploma,Sales,Sales Executive,05-12-2019,5,77200.0,Good,29,Active
+EMP0104,Sowmya Das,26,Female,Bangalore,PhD,Engineering,DevOps Engineer,23-01-2016,8,138200.0,Poor,23,Active
+EMP0105,Rajesh Sharma,44,Male,Delhi,PhD,Finance,Accountant,11-05-2022,2,92900.0,Excellent,12,Active
+EMP0106,Nikhil Rao,55,Male,Bangalore,Bachelor's,Customer Support,Customer Success Manager,31-03-2022,2,55800.0,Average,9,Active
+EMP0107,Ananya Rajan,26,Female,Bangalore,PhD,Sales,Sales Manager,03-11-2023,1,43200.0,Excellent,28,Terminated
+EMP0108,Sneha Patel,50,Female,Delhi,Bachelor's,Sales,Sales Manager,10-08-2019,5,68300.0,Good,9,Active
+EMP0109,Sanjay Rajan,34,Male,Kolkata,PhD,Marketing,Marketing Manager,10-08-2022,2,75200.0,Poor,12,Active
+EMP0110,Ravi Rajan,30,Male,Kolkata,PhD,Customer Support,Customer Success Manager,02-08-2015,9,67800.0,Excellent,16,Terminated
+EMP0111,Suresh Mehta,49,Male,Chennai,Bachelor's,Finance,Accountant,28-06-2017,7,107600.0,Excellent,12,Active
+EMP0112,Rajesh Rajan,28,Male,Kolkata,PhD,Engineering,DevOps Engineer,16-11-2023,1,69900.0,Excellent,15,Active
+EMP0113,Pooja Das,23,Female,Kolkata,PhD,Engineering,Software Engineer,02-06-2017,7,81000.0,Poor,9,Active
+EMP0114,Arun Pillai,51,Male,Delhi,Bachelor's,Customer Support,Customer Success Manager,30-03-2016,8,71500.0,Excellent,18,Terminated
+EMP0115,Priya Das,48,Female,Delhi,Master's,Marketing,Content Strategist,14-06-2022,2,80100.0,Average,17,Active
+EMP0116,Arun Bose,46,Male,Bangalore,PhD,HR,HR Executive,04-11-2017,7,82700.0,Average,7,Active
+EMP0117,Sneha Kumar,33,Female,Chennai,Diploma,Marketing,SEO Specialist,19-10-2022,2,69900.0,Good,22,Active
+EMP0118,Ananya Kumar,24,Female,Chennai,PhD,Customer Support,Support Agent,24-06-2018,6,66700.0,Poor,24,Active
+EMP0119,Ravi Pillai,29,Male,Bangalore,PhD,Marketing,SEO Specialist,25-11-2019,5,99900.0,Poor,5,Active
+EMP0120,Revathi Sharma,27,Female,Chennai,Diploma,Operations,Operations Manager,03-10-2021,3,86500.0,Average,2,Active
+EMP0121,Nithya Rao,50,Female,Hyderabad,PhD,HR,Recruiter,06-01-2020,4,40700.0,Average,8,Resigned
+EMP0122,Vikram Pillai,45,Male,Mumbai,Master's,Operations,Operations Manager,08-05-2015,9,55100.0,Poor,2,Active
+EMP0123,Lakshmi Das,31,Female,Mumbai,Diploma,Engineering,Tech Lead,28-02-2019,5,105800.0,Excellent,16,Resigned
+EMP0124,Ananya Sharma,53,Female,Hyderabad,Diploma,Engineering,Senior Engineer,19-04-2021,3,68500.0,Average,6,Terminated
+EMP0125,Ananya Sharma,50,Female,Bangalore,Master's,Sales,Sales Executive,31-12-2022,2,65500.0,Average,22,Terminated
+EMP0126,Saranya Patel,33,Female,Mumbai,PhD,Operations,Logistics Coordinator,14-09-2020,4,47700.0,Good,25,Active
+EMP0127,Pooja Verma,27,Female,Hyderabad,Bachelor's,Finance,Accountant,20-06-2018,6,104000.0,Poor,24,Resigned
+EMP0128,Rajesh Pillai,51,Male,Hyderabad,PhD,Engineering,QA Engineer,09-06-2016,8,136700.0,Good,16,Active
+EMP0129,Sanjay Patel,32,Male,Bangalore,PhD,Marketing,Content Strategist,15-12-2022,2,52200.0,Average,6,Active
+EMP0130,Nikhil Nair,54,Male,Chennai,Master's,Finance,Financial Analyst,21-08-2021,3,62800.0,Average,26,Resigned
+EMP0131,Sowmya Rajan,48,Female,Mumbai,Bachelor's,Customer Support,Customer Success Manager,01-08-2020,4,51200.0,Average,25,Active
+EMP0132,Divya Rao,50,Female,Mumbai,Diploma,Engineering,Senior Engineer,06-06-2020,4,114500.0,Average,10,Resigned
+EMP0133,Lakshmi Patel,54,Female,Hyderabad,Bachelor's,Customer Support,Support Lead,31-07-2018,6,49600.0,Excellent,7,Active
+EMP0134,Saranya Das,32,Female,Hyderabad,PhD,HR,Recruiter,24-06-2021,3,80700.0,Good,16,Active
+EMP0135,Priya Sharma,37,Female,Hyderabad,Master's,HR,Payroll Specialist,17-07-2021,3,54900.0,Excellent,19,Active
+EMP0136,Kavya Singh,49,Female,Chennai,Master's,Engineering,Software Engineer,19-12-2017,7,154100.0,Poor,12,Active
+EMP0137,Shreya Nair,54,Female,Chennai,Diploma,Engineering,QA Engineer,28-07-2023,1,123100.0,Excellent,12,Active
+EMP0138,Revathi Patel,54,Female,Delhi,Bachelor's,Sales,Business Development Rep,05-07-2015,9,44600.0,Average,14,Active
+EMP0139,Rajesh Menon,32,Male,Kolkata,Diploma,Finance,Finance Manager,30-11-2021,3,84400.0,Average,16,Resigned
+EMP0140,Pooja Bose,43,Female,Hyderabad,Bachelor's,Engineering,DevOps Engineer,03-09-2019,5,132200.0,Excellent,8,Resigned
+EMP0141,Pradeep Kumar,32,Male,Chennai,Diploma,Finance,Auditor,28-08-2016,8,76300.0,Excellent,14,Active
+EMP0142,Arun Singh,52,Male,Bangalore,Bachelor's,Customer Support,Customer Success Manager,30-11-2022,2,37200.0,Good,21,Resigned
+EMP0143,Manoj Menon,44,Male,Delhi,PhD,Finance,Finance Manager,03-11-2021,3,106100.0,Good,9,Active
+EMP0144,Revathi Nair,53,Female,Chennai,PhD,Operations,Operations Analyst,19-05-2020,4,59400.0,Average,18,Active
+EMP0145,Saranya Iyer,40,Female,Bangalore,Bachelor's,Customer Support,Support Agent,24-03-2018,6,37400.0,Poor,23,Terminated
+EMP0146,Bhavana Singh,30,Female,Chennai,Bachelor's,Operations,Operations Manager,26-11-2021,3,83700.0,Good,21,Active
+EMP0147,Arjun Sharma,52,Male,Pune,Bachelor's,HR,HR Manager,22-08-2022,2,40000.0,Good,29,Active
+EMP0148,Amit Nair,25,Male,Hyderabad,Bachelor's,Marketing,SEO Specialist,25-04-2022,2,74600.0,Excellent,28,Active
+EMP0149,Ravi Reddy,33,Male,Bangalore,PhD,Customer Support,Support Lead,03-06-2015,9,35600.0,Excellent,14,Active
+EMP0150,Bhavana Patel,51,Female,Hyderabad,PhD,Customer Support,Customer Success Manager,28-02-2017,7,40600.0,Good,20,Terminated
+EMP0151,Revathi Nair,33,Female,Pune,Diploma,Finance,Accountant,18-10-2019,5,113400.0,Excellent,3,Active
+EMP0152,Bhavana Rajan,46,Female,Delhi,Master's,Engineering,DevOps Engineer,04-01-2020,4,153000.0,Average,23,Active
+EMP0153,Aishwarya Rajan,51,Female,Chennai,PhD,Engineering,Software Engineer,16-10-2016,8,118400.0,Average,20,Terminated
+EMP0154,Karthik Patel,51,Male,Kolkata,PhD,HR,Recruiter,31-08-2019,5,84100.0,Poor,21,Resigned
+EMP0155,Sanjay Mehta,26,Male,Bangalore,Bachelor's,Finance,Finance Manager,10-09-2015,9,114500.0,Good,27,Active
+EMP0156,Pradeep Das,54,Male,Delhi,Diploma,HR,HR Executive,16-08-2015,9,66600.0,Poor,1,Active
+EMP0157,Aishwarya Kumar,22,Female,Pune,Master's,HR,HR Manager,26-06-2021,3,36600.0,Poor,2,Active
+EMP0158,Siddharth Mehta,48,Male,Hyderabad,Master's,Engineering,DevOps Engineer,16-08-2023,1,69600.0,Poor,14,Active
+EMP0159,Divya Pillai,30,Female,Mumbai,PhD,Operations,Logistics Coordinator,30-04-2016,8,54500.0,Poor,23,Resigned
+EMP0160,Suresh Mehta,49,Male,Bangalore,Diploma,Operations,Logistics Coordinator,29-07-2017,7,56300.0,Average,6,Active
+EMP0161,Arjun Verma,23,Male,Delhi,Master's,Operations,Operations Manager,24-04-2017,7,39400.0,Excellent,21,Active
+EMP0162,Arun Mehta,25,Male,Delhi,Master's,Sales,Sales Manager,25-08-2020,4,57900.0,Average,24,Resigned
+EMP0163,Bhavana Patel,36,Female,Pune,Diploma,Operations,Logistics Coordinator,15-05-2018,6,51800.0,Good,13,Terminated
+EMP0164,Sowmya Pillai,48,Female,Hyderabad,Diploma,HR,HR Manager,03-09-2016,8,59800.0,Good,7,Resigned
+EMP0165,Amit Mehta,48,Male,Bangalore,Diploma,Engineering,Tech Lead,01-04-2021,3,121800.0,Poor,6,Active
+EMP0166,Saranya Iyer,34,Female,Mumbai,Bachelor's,Engineering,Tech Lead,04-01-2018,6,110700.0,Excellent,25,Active
+EMP0167,Manoj Rajan,41,Male,Pune,Bachelor's,Customer Support,Support Lead,17-05-2017,7,42600.0,Poor,19,Active
+EMP0168,Sanjay Iyer,46,Male,Delhi,Diploma,Customer Support,Support Lead,25-12-2020,4,53100.0,Average,28,Active
+EMP0169,Revathi Bose,45,Female,Mumbai,PhD,Marketing,Content Strategist,23-08-2019,5,46300.0,Good,0,Terminated
+EMP0170,Kavya Patel,36,Female,Pune,Diploma,Sales,Account Manager,22-05-2021,3,92600.0,Poor,30,Resigned
+EMP0171,Aishwarya Pillai,51,Female,Pune,Master's,Operations,Operations Manager,21-03-2023,1,83300.0,Good,17,Active
+EMP0172,Sanjay Kumar,25,Male,Pune,Bachelor's,Customer Support,Support Agent,17-08-2019,5,,Good,4,Active
+EMP0173,Priya Das,52,Female,Chennai,Diploma,Operations,Logistics Coordinator,06-03-2015,9,44700.0,Poor,16,Active
+EMP0174,Priya Singh,49,Female,Mumbai,Master's,Customer Support,Customer Success Manager,14-03-2016,8,43900.0,Good,19,Active
+EMP0175,Revathi Reddy,47,Female,Pune,Diploma,Engineering,DevOps Engineer,03-05-2021,3,87700.0,Good,26,Active
+EMP0176,Vikram Reddy,52,Male,Hyderabad,Bachelor's,HR,Payroll Specialist,21-02-2022,2,34500.0,Good,27,Active
+EMP0177,Siddharth Singh,35,Male,Delhi,Diploma,Engineering,Senior Engineer,15-01-2018,6,60000.0,Average,21,Resigned
+EMP0178,Priya Rajan,47,Female,Kolkata,Bachelor's,Finance,Accountant,10-05-2018,6,71200.0,Good,27,Resigned
+EMP0179,Lakshmi Verma,27,Female,Bangalore,PhD,Operations,Operations Analyst,08-08-2015,9,49000.0,Good,19,Active
+EMP0180,Revathi Iyer,50,Female,Mumbai,Diploma,Engineering,DevOps Engineer,23-07-2017,7,108100.0,Poor,21,Active
+EMP0181,Revathi Rajan,27,Female,Hyderabad,PhD,Operations,Operations Analyst,23-09-2016,8,70600.0,Good,10,Terminated
+EMP0182,Pooja Iyer,28,Female,Delhi,Master's,Customer Support,Support Lead,24-12-2015,9,49700.0,Poor,16,Resigned
+EMP0183,Shreya Sharma,46,Female,Delhi,Bachelor's,Finance,Finance Manager,10-04-2018,6,102000.0,Excellent,28,Terminated
+EMP0184,Nikhil Reddy,39,Male,Hyderabad,PhD,Sales,Sales Manager,04-01-2018,6,72100.0,Excellent,8,Active
+EMP0185,Rajesh Nair,34,Male,Bangalore,Diploma,Sales,Business Development Rep,14-03-2016,8,52900.0,Excellent,26,Active
+EMP0186,Pooja Iyer,41,Female,Mumbai,PhD,HR,Recruiter,06-10-2021,3,78300.0,Poor,30,Active
+EMP0187,Nithya Verma,46,Female,Mumbai,PhD,Sales,Account Manager,24-10-2023,1,62000.0,Excellent,18,Resigned
+EMP0188,Pradeep Mehta,50,Male,Pune,PhD,Operations,Operations Analyst,08-10-2022,2,37200.0,Poor,9,Active
+EMP0189,Revathi Reddy,52,Female,Chennai,Diploma,Engineering,QA Engineer,28-12-2020,4,124100.0,Poor,25,Resigned
+EMP0190,Vikram Verma,32,Male,Kolkata,Bachelor's,Sales,Account Manager,25-04-2021,3,104900.0,Poor,13,Active
+EMP0191,Sanjay Rao,50,Male,Chennai,PhD,Finance,Accountant,22-05-2019,5,110100.0,Good,15,Active
+EMP0192,Vikram Bose,44,Male,Hyderabad,PhD,Operations,Operations Analyst,06-11-2018,6,65400.0,Poor,3,Active
+EMP0193,Divya Nair,23,Female,Mumbai,PhD,Engineering,Software Engineer,08-04-2022,2,68100.0,Good,16,Terminated
+EMP0194,Pooja Rajan,33,Female,Delhi,Master's,Customer Support,Support Lead,08-03-2022,2,55900.0,Excellent,28,Terminated
+EMP0195,Priya Rao,39,Female,Bangalore,Bachelor's,Sales,Sales Manager,22-06-2021,3,46500.0,Good,6,Active
+EMP0196,Shreya Pillai,47,Female,Pune,Bachelor's,Marketing,Marketing Manager,26-11-2018,6,66700.0,Good,25,Terminated
+EMP0197,Nikhil Patel,37,Male,Hyderabad,PhD,Marketing,Marketing Analyst,24-04-2016,8,57100.0,Good,13,Resigned
+EMP0198,Sneha Mehta,33,Female,Kolkata,Master's,Operations,Logistics Coordinator,28-06-2020,4,52100.0,Good,14,Active
+EMP0199,Manoj Patel,54,Male,Kolkata,Diploma,Sales,Business Development Rep,03-08-2019,5,87400.0,Poor,14,Terminated
+EMP0200,Amit Verma,24,Male,Delhi,PhD,Sales,Account Manager,09-07-2017,7,77900.0,Good,23,Active
+EMP0201,Deepak Sharma,24,Male,Kolkata,Diploma,Marketing,SEO Specialist,15-02-2021,3,53400.0,Excellent,20,Terminated
+EMP0202,Manoj Nair,50,Male,Delhi,Bachelor's,Marketing,Marketing Analyst,12-09-2023,1,89200.0,Good,22,Terminated
+EMP0203,Sneha Das,35,Female,Delhi,Bachelor's,Sales,Sales Manager,24-05-2021,3,62800.0,Average,5,Resigned
+EMP0204,Nithya Nair,28,Female,Mumbai,Master's,Customer Support,Customer Success Manager,31-05-2023,1,52600.0,Average,22,Terminated
+EMP0205,Saranya Rajan,47,Female,Hyderabad,Diploma,Customer Support,Customer Success Manager,05-08-2016,8,56900.0,Poor,2,Active
+EMP0206,Arun Singh,45,Male,Chennai,Diploma,Operations,Operations Manager,22-06-2020,4,58200.0,Excellent,23,Terminated
+EMP0207,Saranya Sharma,47,Female,Kolkata,Master's,Customer Support,Customer Success Manager,26-10-2019,5,46400.0,Average,9,Active
+EMP0208,Revathi Iyer,24,Female,Kolkata,Bachelor's,Operations,Operations Analyst,08-01-2022,2,84300.0,,5,Active
+EMP0209,Ananya Rao,32,Female,Bangalore,PhD,Sales,Account Manager,18-01-2016,8,87800.0,Average,21,Active
+EMP0210,Sowmya Nair,36,Female,Mumbai,Diploma,Operations,Logistics Coordinator,08-05-2022,2,39900.0,Excellent,15,Active
+EMP0211,Priya Kumar,29,Female,Hyderabad,Diploma,Operations,Operations Manager,13-10-2022,2,41600.0,Excellent,2,Active
+EMP0212,Meera Menon,46,Female,Delhi,Master's,Marketing,Content Strategist,12-03-2022,2,81000.0,Excellent,0,Resigned
+EMP0213,Aishwarya Rajan,31,Female,Chennai,Diploma,Operations,Logistics Coordinator,28-11-2021,3,79200.0,Good,4,Active
+EMP0214,Meera Reddy,37,Female,Chennai,PhD,Marketing,Content Strategist,25-03-2022,2,42500.0,Average,27,Terminated
+EMP0215,Sanjay Das,47,Male,Chennai,PhD,Finance,Accountant,31-03-2022,2,49100.0,Poor,7,Active
+EMP0216,Rajesh Menon,46,Male,Kolkata,Diploma,Marketing,Content Strategist,05-02-2019,5,,Good,2,Active
+EMP0217,Ananya Kumar,54,Female,Pune,PhD,Engineering,QA Engineer,18-01-2022,2,146500.0,Poor,12,Active
+EMP0218,Suresh Sharma,54,Male,Pune,Master's,Marketing,Marketing Analyst,28-09-2016,8,79500.0,Poor,24,Resigned
+EMP0219,Suresh Rao,25,Male,Delhi,Master's,HR,Recruiter,20-12-2015,9,65100.0,Poor,1,Resigned
+EMP0220,Vikram Kumar,22,Male,Bangalore,Master's,Operations,Operations Analyst,26-07-2020,4,59000.0,Average,4,Active
+EMP0221,Amit Menon,49,Male,Hyderabad,PhD,Engineering,DevOps Engineer,15-11-2020,4,62500.0,Excellent,16,Active
+EMP0222,Rajesh Patel,29,Male,Mumbai,Master's,Marketing,Marketing Analyst,23-04-2023,1,68900.0,Excellent,1,Active
+EMP0223,Rahul Menon,48,Male,Kolkata,Master's,Customer Support,Support Agent,11-08-2018,6,49400.0,Average,2,Active
+EMP0224,Rahul Rajan,24,Male,Chennai,Diploma,Customer Support,Customer Success Manager,10-10-2015,9,65200.0,Average,17,Active
+EMP0225,Nithya Verma,51,Female,Chennai,PhD,Marketing,Content Strategist,20-08-2021,3,70000.0,Good,29,Active
+EMP0226,Sowmya Bose,43,Female,Mumbai,Bachelor's,Operations,Operations Analyst,06-07-2023,1,74300.0,Average,16,Active
+EMP0227,Rahul Rao,24,Male,Pune,Master's,Marketing,Marketing Analyst,29-10-2020,4,69800.0,Average,2,Active
+EMP0228,Divya Das,49,Female,Pune,Master's,Finance,Financial Analyst,27-08-2017,7,85500.0,Average,26,Active
+EMP0229,Ananya Sharma,28,Female,Hyderabad,Master's,Sales,Sales Manager,08-03-2016,8,57100.0,Poor,3,Active
+EMP0230,Manoj Nair,29,Male,Kolkata,Bachelor's,HR,HR Manager,07-10-2016,8,83900.0,Excellent,27,Active
+EMP0231,Rajesh Reddy,41,Male,Pune,PhD,Finance,Financial Analyst,13-12-2016,8,54700.0,Poor,17,Resigned
+EMP0232,Vikram Kumar,30,Male,Delhi,Master's,Engineering,Senior Engineer,29-06-2019,5,108300.0,Excellent,8,Resigned
+EMP0233,Karthik Menon,30,Male,Mumbai,Bachelor's,Operations,Operations Manager,20-09-2018,6,41600.0,Poor,29,Active
+EMP0234,Pooja Kumar,33,Female,Mumbai,PhD,HR,Payroll Specialist,29-05-2017,7,49700.0,Average,1,Active
+EMP0235,Pooja Reddy,25,Female,Pune,Bachelor's,Finance,Auditor,19-02-2018,6,94900.0,Poor,28,Active
+EMP0236,Arun Verma,52,Male,Bangalore,Diploma,Operations,Operations Manager,10-11-2018,6,,Average,5,Active
+EMP0237,Siddharth Verma,25,Male,Chennai,Diploma,Customer Support,Support Lead,08-12-2020,4,55200.0,Good,7,Active
+EMP0238,Amit Rajan,44,Male,Pune,Master's,Finance,Auditor,22-12-2016,8,84700.0,Average,11,Terminated
+EMP0239,Nithya Das,53,Female,Mumbai,PhD,Sales,Sales Manager,20-12-2016,8,71800.0,Excellent,19,Active
+EMP0240,Rajesh Menon,30,Male,Mumbai,PhD,Finance,Accountant,15-01-2023,1,64400.0,Excellent,18,Active
+EMP0241,Ravi Singh,26,Male,Bangalore,PhD,Customer Support,Support Lead,25-11-2022,2,54300.0,Excellent,10,Active
+EMP0242,Revathi Pillai,33,Female,Bangalore,PhD,HR,HR Manager,03-07-2017,7,85600.0,Good,23,Active
+EMP0243,Pradeep Das,33,Male,Mumbai,PhD,HR,HR Executive,09-11-2021,3,49900.0,Excellent,10,Active
+EMP0244,Sneha Pillai,50,Female,Bangalore,Bachelor's,Engineering,DevOps Engineer,22-12-2017,7,84600.0,,25,Active
+EMP0245,Pooja Rao,48,Female,Kolkata,Diploma,HR,Recruiter,01-04-2019,5,61100.0,Poor,15,Active
+EMP0246,Rahul Mehta,40,Male,Mumbai,Bachelor's,Engineering,Software Engineer,29-07-2018,6,88500.0,Excellent,28,Active
+EMP0247,Rajesh Das,23,Male,Chennai,Diploma,Finance,Auditor,01-05-2022,2,65100.0,Poor,3,Active
+EMP0248,Aishwarya Singh,38,Female,Delhi,PhD,Operations,Logistics Coordinator,03-05-2018,6,49700.0,Excellent,17,Active
+EMP0249,Priya Reddy,52,Female,Bangalore,Master's,Engineering,DevOps Engineer,02-02-2016,8,60800.0,Good,2,Terminated
+EMP0250,Pooja Mehta,27,Female,Hyderabad,Diploma,Operations,Operations Manager,27-01-2017,7,63300.0,Average,1,Active
+EMP0251,Ravi Nair,31,Male,Mumbai,Bachelor's,Finance,Financial Analyst,18-12-2015,9,99500.0,Poor,17,Resigned
+EMP0252,Shreya Pillai,37,Female,Delhi,Diploma,Customer Support,Support Lead,09-05-2018,6,38000.0,Excellent,28,Resigned
+EMP0253,Vikram Verma,32,Male,Pune,Master's,HR,Recruiter,28-02-2017,7,42400.0,Poor,13,Active
+EMP0254,Ravi Das,26,Male,Delhi,Bachelor's,Marketing,SEO Specialist,09-05-2019,5,78000.0,,14,Active
+EMP0255,Divya Reddy,28,Female,Bangalore,Bachelor's,Sales,Sales Manager,23-04-2021,3,88200.0,Average,28,Resigned
+EMP0256,Nithya Das,33,Female,Hyderabad,PhD,HR,HR Executive,09-07-2019,5,48300.0,Poor,28,Active
+EMP0257,Pradeep Mehta,23,Male,Kolkata,PhD,Marketing,SEO Specialist,25-11-2023,1,56000.0,Average,22,Active
+EMP0258,Rahul Nair,42,Male,Hyderabad,PhD,Operations,Operations Manager,05-03-2023,1,59100.0,Excellent,6,Active
+EMP0259,Revathi Singh,25,Female,Kolkata,Master's,Customer Support,Support Lead,26-09-2015,9,63000.0,Poor,27,Active
+EMP0260,Karthik Menon,25,Male,Mumbai,Master's,Customer Support,Support Agent,16-05-2015,9,60300.0,Average,8,Terminated
+EMP0261,Sowmya Menon,37,Female,Delhi,PhD,Engineering,Software Engineer,25-06-2020,4,133500.0,Good,17,Active
+EMP0262,Aishwarya Bose,40,Female,Pune,Bachelor's,Operations,Operations Analyst,03-05-2019,5,37400.0,Good,7,Active
+EMP0263,Shreya Kumar,22,Female,Bangalore,Diploma,Customer Support,Customer Success Manager,25-06-2016,8,50200.0,Excellent,19,Active
+EMP0264,Lakshmi Menon,51,Female,Chennai,PhD,HR,HR Manager,12-06-2017,7,68400.0,Poor,0,Resigned
+EMP0265,Shreya Pillai,41,Female,Bangalore,Bachelor's,Finance,Finance Manager,27-05-2020,4,53100.0,Average,27,Terminated
+EMP0266,Ananya Patel,25,Female,Chennai,Diploma,Finance,Accountant,29-05-2022,2,85700.0,Good,20,Terminated
+EMP0267,Lakshmi Reddy,34,Female,Bangalore,PhD,Operations,Operations Analyst,23-02-2023,1,77700.0,Poor,16,Terminated
+EMP0268,Suresh Sharma,38,Male,Bangalore,Master's,HR,Recruiter,16-08-2022,2,55700.0,Excellent,7,Active
+EMP0269,Meera Nair,51,Female,Mumbai,Bachelor's,Finance,Finance Manager,11-04-2020,4,54200.0,Excellent,16,Active
+EMP0270,Lakshmi Kumar,30,Female,Bangalore,Master's,Customer Support,Support Agent,04-11-2018,6,61800.0,Poor,27,Active
+EMP0271,Meera Pillai,25,Female,Kolkata,Bachelor's,Sales,Account Manager,26-01-2020,4,56600.0,Good,5,Resigned
+EMP0272,Rahul Das,47,Male,Mumbai,Diploma,HR,Payroll Specialist,09-05-2020,4,57200.0,,23,Resigned
+EMP0273,Revathi Bose,23,Female,Mumbai,Bachelor's,Finance,Accountant,10-01-2022,2,74500.0,Average,3,Active
+EMP0274,Vikram Bose,40,Male,Pune,Diploma,Engineering,DevOps Engineer,01-03-2023,1,119900.0,Average,4,Active
+EMP0275,Revathi Rajan,23,Female,Chennai,Master's,Sales,Business Development Rep,07-07-2017,7,88000.0,Good,18,Terminated
+EMP0276,Arun Menon,25,Male,Pune,Bachelor's,Operations,Operations Manager,04-06-2022,2,40800.0,Excellent,3,Active
+EMP0277,Pooja Rao,22,Female,Delhi,PhD,Sales,Sales Manager,20-09-2019,5,81900.0,Average,22,Resigned
+EMP0278,Sanjay Rao,40,Male,Mumbai,Bachelor's,Finance,Financial Analyst,20-10-2023,1,55400.0,Good,24,Resigned
+EMP0279,Rajesh Rao,32,Male,Mumbai,Bachelor's,HR,HR Manager,23-02-2021,3,,Poor,0,Active
+EMP0280,Ravi Das,31,Male,Pune,Bachelor's,Operations,Operations Manager,28-09-2023,1,64200.0,Excellent,7,Active
+EMP0281,Pooja Kumar,24,Female,Chennai,PhD,Engineering,Senior Engineer,15-01-2019,5,144400.0,Poor,3,Terminated
+EMP0282,Ravi Patel,32,Male,Chennai,PhD,Operations,Logistics Coordinator,04-01-2019,5,67600.0,Average,11,Terminated
+EMP0283,Lakshmi Mehta,52,Female,Pune,Diploma,Marketing,Marketing Manager,11-04-2022,2,94800.0,Excellent,23,Active
+EMP0284,Vikram Reddy,50,Male,Kolkata,Master's,Finance,Auditor,08-11-2021,3,93500.0,Excellent,23,Terminated
+EMP0285,Divya Menon,24,Female,Kolkata,Bachelor's,HR,Payroll Specialist,07-12-2017,7,80900.0,Excellent,21,Terminated
+EMP0286,Nikhil Bose,49,Male,Kolkata,Master's,Marketing,Marketing Analyst,27-05-2020,4,65100.0,Poor,26,Active
+EMP0287,Arjun Pillai,53,Male,Bangalore,Master's,Sales,Business Development Rep,03-11-2015,9,97800.0,Average,8,Active
+EMP0288,Lakshmi Bose,51,Female,Hyderabad,Diploma,Sales,Sales Executive,26-12-2023,1,74000.0,Excellent,10,Active
+EMP0289,Vikram Reddy,22,Male,Delhi,Bachelor's,HR,HR Executive,18-11-2023,1,71400.0,Average,6,Resigned
+EMP0290,Meera Bose,51,Female,Pune,PhD,Engineering,Senior Engineer,13-04-2021,3,136400.0,Poor,11,Terminated
+EMP0291,Arjun Iyer,55,Male,Mumbai,PhD,Marketing,SEO Specialist,15-11-2022,2,43200.0,Good,26,Active
+EMP0292,Suresh Das,29,Male,Kolkata,Diploma,Sales,Sales Manager,02-06-2017,7,71200.0,Average,13,Active
+EMP0293,Amit Menon,54,Male,Hyderabad,Master's,HR,Payroll Specialist,05-08-2020,4,36600.0,Excellent,26,Resigned
+EMP0294,Pradeep Das,28,Male,Hyderabad,Diploma,Sales,Sales Manager,17-05-2022,2,77800.0,Average,13,Resigned
+EMP0295,Suresh Reddy,50,Male,Delhi,Master's,Marketing,SEO Specialist,19-07-2016,8,75900.0,Average,27,Terminated
+EMP0296,Karthik Rajan,44,Male,Chennai,Master's,Finance,Finance Manager,19-12-2022,2,66400.0,Average,24,Terminated
+EMP0297,Sowmya Rao,40,Female,Mumbai,Diploma,Customer Support,Customer Success Manager,22-02-2015,9,65700.0,Excellent,1,Active
+EMP0298,Suresh Pillai,25,Male,Kolkata,PhD,Marketing,Content Strategist,15-04-2017,7,95600.0,Excellent,14,Active
+EMP0299,Pradeep Pillai,37,Male,Kolkata,PhD,Finance,Auditor,09-10-2022,2,48700.0,Poor,21,Active
+EMP0300,Pradeep Nair,36,Male,Mumbai,PhD,Sales,Business Development Rep,20-06-2023,1,75200.0,Good,9,Terminated
+EMP0301,Rahul Patel,29,Male,Mumbai,Diploma,Operations,Logistics Coordinator,16-06-2015,9,67700.0,,18,Active
+EMP0302,Aishwarya Menon,31,Female,Kolkata,PhD,Sales,Sales Executive,10-09-2021,3,43700.0,Average,18,Active
+EMP0303,Shreya Rajan,54,Female,Bangalore,Master's,Sales,Sales Executive,31-08-2019,5,78600.0,Poor,7,Active
+EMP0304,Meera Nair,22,Female,Delhi,Bachelor's,Sales,Business Development Rep,02-07-2022,2,60500.0,Good,29,Terminated
+EMP0305,Lakshmi Menon,46,Female,Kolkata,PhD,Customer Support,Support Agent,21-01-2021,3,45200.0,Average,16,Resigned
+EMP0306,Rajesh Singh,32,Male,Hyderabad,Bachelor's,Engineering,Software Engineer,11-01-2022,2,60400.0,Good,26,Terminated
+EMP0307,Sowmya Bose,23,Female,Chennai,Diploma,Engineering,Senior Engineer,15-01-2023,1,94100.0,Excellent,5,Active
+EMP0308,Siddharth Nair,50,Male,Chennai,Diploma,HR,Payroll Specialist,09-11-2019,5,,Poor,17,Terminated
+EMP0309,Amit Rao,26,Male,Chennai,PhD,Finance,Financial Analyst,21-08-2020,4,58300.0,Average,9,Resigned
+EMP0310,Saranya Pillai,32,Female,Mumbai,Master's,Engineering,QA Engineer,12-07-2016,8,158300.0,Average,9,Terminated
+EMP0311,Priya Singh,31,Female,Delhi,Bachelor's,Customer Support,Customer Success Manager,21-06-2015,9,40400.0,Poor,30,Resigned
+EMP0312,Ananya Reddy,31,Female,Chennai,Master's,Operations,Logistics Coordinator,23-01-2017,7,56800.0,Average,5,Active
+EMP0313,Ravi Verma,26,Male,Pune,PhD,Finance,Auditor,14-07-2022,2,50900.0,Excellent,18,Active
+EMP0314,Nikhil Pillai,40,Male,Delhi,Bachelor's,Sales,Sales Executive,03-03-2017,7,66300.0,Poor,21,Active
+EMP0315,Revathi Iyer,22,Female,Kolkata,PhD,HR,Recruiter,05-10-2017,7,58200.0,Poor,11,Active
+EMP0316,Pooja Mehta,53,Female,Kolkata,Bachelor's,Marketing,SEO Specialist,20-12-2016,8,91200.0,Excellent,26,Active
+EMP0317,Aishwarya Menon,26,Female,Mumbai,Bachelor's,Operations,Operations Analyst,08-09-2020,4,73600.0,Poor,29,Resigned
+EMP0318,Sowmya Verma,47,Female,Delhi,Master's,Sales,Account Manager,29-08-2023,1,74700.0,Good,16,Active
+EMP0319,Nikhil Rajan,32,Male,Pune,Master's,Customer Support,Customer Success Manager,02-01-2020,5,39800.0,Good,15,Terminated
+EMP0320,Ananya Sharma,36,Female,Hyderabad,Bachelor's,Marketing,SEO Specialist,01-07-2022,2,51700.0,Average,29,Active
+EMP0321,Divya Rao,38,Female,Bangalore,Master's,Finance,Finance Manager,23-03-2019,5,95900.0,Excellent,12,Resigned
+EMP0322,Meera Bose,53,Female,Mumbai,Diploma,Customer Support,Support Lead,10-10-2021,3,30000.0,Good,7,Active
+EMP0323,Rahul Patel,29,Male,Pune,Master's,Sales,Account Manager,26-08-2019,5,94000.0,Excellent,15,Active
+EMP0324,Priya Rajan,32,Female,Mumbai,Master's,Engineering,Senior Engineer,22-01-2022,2,118400.0,Good,8,Active
+EMP0325,Nithya Das,40,Female,Mumbai,Bachelor's,Operations,Operations Analyst,06-06-2017,7,71600.0,Poor,7,Active
+EMP0326,Deepak Pillai,32,Male,Mumbai,PhD,Finance,Finance Manager,01-02-2020,4,,Poor,3,Active
+EMP0327,Saranya Patel,33,Female,Hyderabad,Diploma,Finance,Financial Analyst,23-11-2021,3,49900.0,Excellent,21,Active
+EMP0328,Siddharth Verma,49,Male,Kolkata,Diploma,Operations,Logistics Coordinator,26-02-2019,5,42500.0,Poor,15,Active
+EMP0329,Arun Patel,36,Male,Mumbai,Bachelor's,Marketing,Marketing Manager,06-03-2018,6,83900.0,Poor,0,Active
+EMP0330,Sanjay Kumar,42,Male,Delhi,Diploma,HR,Recruiter,23-01-2019,5,41100.0,Poor,8,Terminated
+EMP0331,Nithya Nair,35,Female,Bangalore,Diploma,Operations,Operations Manager,11-03-2021,3,86300.0,Poor,17,Active
+EMP0332,Nithya Iyer,47,Female,Mumbai,Master's,Customer Support,Customer Success Manager,24-05-2022,2,34700.0,Poor,3,Terminated
+EMP0333,Revathi Singh,32,Female,Delhi,Diploma,Finance,Financial Analyst,17-02-2022,2,42100.0,Good,13,Active
+EMP0334,Divya Das,47,Female,Hyderabad,PhD,Engineering,QA Engineer,24-12-2022,2,,Good,14,Terminated
+EMP0335,Ananya Kumar,54,Female,Mumbai,Master's,Customer Support,Customer Success Manager,24-11-2021,3,,Excellent,20,Active
+EMP0336,Revathi Reddy,47,Female,Delhi,Master's,Marketing,Marketing Manager,21-10-2020,4,43800.0,Excellent,9,Active
+EMP0337,Meera Bose,34,Female,Hyderabad,Diploma,Marketing,Content Strategist,13-07-2019,5,75200.0,Average,16,Active
+EMP0338,Meera Sharma,38,Female,Kolkata,PhD,Customer Support,Customer Success Manager,14-10-2022,2,56600.0,Poor,10,Active
+EMP0339,Bhavana Das,52,Female,Pune,Bachelor's,Customer Support,Support Agent,22-11-2017,7,38400.0,Good,7,Terminated
+EMP0340,Shreya Singh,37,Female,Delhi,PhD,Engineering,DevOps Engineer,16-01-2016,8,117300.0,Average,29,Active
+EMP0341,Siddharth Das,34,Male,Mumbai,Diploma,Marketing,Content Strategist,08-04-2023,1,49100.0,Good,7,Active
+EMP0342,Sneha Verma,27,Female,Bangalore,Diploma,Engineering,Software Engineer,19-11-2021,3,55700.0,Excellent,19,Active
+EMP0343,Pooja Patel,39,Female,Delhi,Diploma,Customer Support,Customer Success Manager,28-06-2017,7,37700.0,Poor,1,Active
+EMP0344,Manoj Sharma,51,Male,Delhi,PhD,Operations,Logistics Coordinator,24-09-2022,2,31600.0,Good,3,Active
+EMP0345,Sneha Singh,39,Female,Hyderabad,Diploma,Marketing,Content Strategist,16-11-2021,3,61200.0,Good,6,Active
+EMP0346,Saranya Reddy,33,Female,Bangalore,Master's,Marketing,Marketing Manager,16-06-2021,3,82900.0,Excellent,25,Terminated
+EMP0347,Ananya Patel,31,Female,Kolkata,Diploma,Customer Support,Customer Success Manager,09-02-2015,9,48800.0,Poor,20,Active
+EMP0348,Kavya Nair,47,Female,Hyderabad,Bachelor's,Finance,Financial Analyst,29-09-2022,2,62700.0,Good,26,Active
+EMP0349,Kavya Iyer,44,Female,Delhi,Bachelor's,Marketing,SEO Specialist,14-08-2019,5,49000.0,Good,20,Resigned
+EMP0350,Meera Iyer,53,Female,Pune,Diploma,Operations,Logistics Coordinator,18-11-2015,9,70800.0,Average,30,Active
+EMP0351,Lakshmi Pillai,26,Female,Pune,Bachelor's,Finance,Auditor,25-10-2016,8,92800.0,Average,9,Active
+EMP0352,Kavya Menon,55,Female,Pune,Diploma,HR,HR Manager,23-08-2019,5,45300.0,Excellent,7,Active
+EMP0353,Karthik Patel,28,Male,Delhi,Bachelor's,HR,HR Executive,22-04-2020,4,68400.0,Excellent,24,Active
+EMP0354,Vikram Pillai,36,Male,Delhi,Master's,HR,HR Manager,10-04-2023,1,50000.0,Good,26,Active
+EMP0355,Saranya Menon,51,Female,Delhi,PhD,Marketing,Marketing Manager,24-02-2021,3,66500.0,Good,14,Resigned
+EMP0356,Shreya Pillai,41,Female,Bangalore,PhD,Operations,Logistics Coordinator,26-05-2020,4,69200.0,Excellent,11,Active
+EMP0357,Arjun Singh,44,Male,Bangalore,PhD,Customer Support,Support Agent,05-04-2020,4,33200.0,Poor,0,Active
+EMP0358,Amit Kumar,34,Male,Pune,Diploma,Finance,Finance Manager,15-04-2021,3,101200.0,Good,23,Active
+EMP0359,Suresh Sharma,55,Male,Mumbai,PhD,HR,Recruiter,12-03-2018,6,82000.0,Average,27,Active
+EMP0360,Nikhil Mehta,39,Male,Delhi,Diploma,Finance,Auditor,08-02-2017,7,85800.0,Good,0,Active
+EMP0361,Sneha Rao,36,Female,Hyderabad,Bachelor's,HR,HR Executive,09-09-2016,8,43000.0,Good,9,Active
+EMP0362,Pooja Rao,43,Female,Chennai,Bachelor's,Customer Support,Support Agent,02-06-2023,1,35200.0,Average,17,Active
+EMP0363,Saranya Reddy,29,Female,Hyderabad,Master's,Customer Support,Support Agent,26-04-2019,5,59100.0,Excellent,23,Active
+EMP0364,Manoj Reddy,42,Male,Hyderabad,Master's,Operations,Operations Manager,21-01-2022,2,78900.0,Excellent,20,Active
+EMP0365,Ravi Pillai,37,Male,Chennai,Diploma,Sales,Sales Executive,22-08-2018,6,41000.0,,12,Resigned
+EMP0366,Deepak Verma,31,Male,Chennai,PhD,Operations,Operations Manager,24-08-2023,1,36900.0,Good,21,Active
+EMP0367,Arjun Iyer,28,Male,Pune,Master's,Operations,Operations Analyst,21-06-2020,4,,Average,6,Active
+EMP0368,Suresh Menon,50,Male,Mumbai,PhD,Engineering,QA Engineer,01-02-2021,3,145900.0,Good,17,Resigned
+EMP0369,Saranya Bose,26,Female,Chennai,Master's,Finance,Accountant,15-01-2020,4,82900.0,Average,24,Active
+EMP0370,Siddharth Kumar,37,Male,Delhi,PhD,Finance,Finance Manager,01-02-2023,1,50200.0,Poor,21,Active
+EMP0371,Meera Reddy,29,Female,Mumbai,Bachelor's,Operations,Operations Manager,13-11-2020,4,75700.0,Excellent,27,Active
+EMP0372,Vikram Kumar,53,Male,Mumbai,PhD,Finance,Auditor,21-07-2015,9,96600.0,Excellent,20,Active
+EMP0373,Manoj Verma,45,Male,Bangalore,Diploma,Operations,Operations Analyst,20-02-2019,5,91800.0,Excellent,16,Resigned
+EMP0374,Divya Rajan,28,Female,Pune,Master's,Finance,Financial Analyst,17-12-2020,4,94100.0,Good,7,Resigned
+EMP0375,Aishwarya Sharma,44,Female,Delhi,Diploma,Customer Support,Customer Success Manager,17-11-2022,2,54400.0,Good,12,Active
+EMP0376,Bhavana Iyer,45,Female,Mumbai,Diploma,Marketing,SEO Specialist,28-07-2023,1,77900.0,Average,18,Resigned
+EMP0377,Meera Mehta,22,Female,Chennai,Bachelor's,HR,Payroll Specialist,11-03-2018,6,72200.0,Good,9,Active
+EMP0378,Priya Verma,39,Female,Mumbai,Master's,Customer Support,Customer Success Manager,22-01-2016,8,39000.0,Average,8,Active
+EMP0379,Suresh Verma,47,Male,Mumbai,Master's,Marketing,Marketing Analyst,27-03-2023,1,42000.0,Average,15,Active
+EMP0380,Deepak Pillai,46,Male,Hyderabad,Bachelor's,Marketing,Marketing Analyst,01-10-2023,1,39800.0,Average,29,Active
+EMP0381,Pradeep Pillai,22,Male,Delhi,Diploma,Customer Support,Customer Success Manager,10-08-2015,9,59100.0,Excellent,18,Active
+EMP0382,Rahul Kumar,47,Male,Hyderabad,Diploma,Operations,Logistics Coordinator,11-06-2023,1,70700.0,Excellent,9,Active
+EMP0383,Divya Mehta,47,Female,Mumbai,PhD,Finance,Financial Analyst,15-12-2015,9,106000.0,Poor,24,Terminated
+EMP0384,Lakshmi Pillai,55,Female,Pune,Master's,Finance,Accountant,19-09-2017,7,56700.0,Poor,29,Active
+EMP0385,Lakshmi Iyer,42,Female,Bangalore,PhD,Marketing,Content Strategist,29-08-2021,3,79600.0,Average,19,Active
+EMP0386,Manoj Kumar,34,Male,Delhi,PhD,Customer Support,Support Agent,30-09-2016,8,36500.0,Excellent,29,Active
+EMP0387,Priya Iyer,41,Female,Delhi,Diploma,Operations,Operations Analyst,13-04-2020,4,36200.0,Good,6,Terminated
+EMP0388,Shreya Mehta,23,Female,Chennai,Diploma,Finance,Accountant,15-07-2021,3,110800.0,Average,9,Active
+EMP0389,Priya Mehta,26,Female,Chennai,Diploma,Operations,Operations Analyst,28-05-2022,2,51500.0,Average,9,Active
+EMP0390,Arun Singh,42,Male,Delhi,Diploma,Operations,Operations Analyst,11-09-2021,3,66900.0,Good,30,Active
+EMP0391,Arjun Rajan,43,Male,Bangalore,Diploma,Finance,Finance Manager,31-05-2019,5,63300.0,Average,11,Terminated
+EMP0392,Revathi Kumar,46,Female,Hyderabad,Bachelor's,Operations,Operations Manager,23-03-2021,3,51200.0,Good,21,Active
+EMP0393,Arun Rajan,49,Male,Pune,PhD,Finance,Accountant,15-10-2021,3,87400.0,Good,4,Active
+EMP0394,Ravi Patel,49,Male,Delhi,Master's,Marketing,Content Strategist,11-05-2022,2,73700.0,Average,17,Active
+EMP0395,Saranya Menon,42,Female,Kolkata,Diploma,Sales,Sales Executive,12-08-2019,5,61900.0,Average,6,Active
+EMP0396,Nithya Das,36,Female,Kolkata,Master's,Finance,Accountant,16-09-2022,2,45900.0,Excellent,15,Terminated
+EMP0397,Aishwarya Pillai,46,Female,Chennai,Diploma,Marketing,Content Strategist,24-04-2020,4,47400.0,,13,Active
+EMP0398,Lakshmi Rajan,34,Female,Bangalore,Master's,Operations,Logistics Coordinator,28-09-2015,9,54200.0,Poor,27,Terminated
+EMP0399,Revathi Kumar,42,Female,Chennai,Diploma,Finance,Auditor,09-11-2021,3,114300.0,Excellent,14,Resigned
+EMP0400,Sanjay Singh,46,Male,Kolkata,Bachelor's,HR,HR Executive,16-02-2017,7,58900.0,Poor,26,Active
+EMP0401,Nithya Menon,31,Female,Kolkata,Diploma,Engineering,Tech Lead,31-03-2022,2,110600.0,Excellent,18,Active
+EMP0402,Arun Reddy,23,Male,Chennai,Master's,Marketing,Marketing Manager,02-02-2020,4,81500.0,Good,8,Active
+EMP0403,Pradeep Rao,29,Male,Kolkata,Diploma,Engineering,Software Engineer,10-02-2022,2,98900.0,Poor,16,Terminated
+EMP0404,Priya Verma,31,Female,Bangalore,Master's,Sales,Account Manager,15-08-2016,8,62400.0,Excellent,9,Active
+EMP0405,Sowmya Patel,34,Female,Kolkata,Bachelor's,Engineering,Senior Engineer,25-12-2021,3,84800.0,,15,Active
+EMP0406,Ananya Rajan,51,Female,Delhi,Diploma,Finance,Auditor,15-12-2019,5,59100.0,Excellent,8,Active
+EMP0407,Arjun Patel,44,Male,Chennai,Bachelor's,Sales,Sales Executive,18-08-2016,8,95500.0,Average,1,Active
+EMP0408,Nikhil Nair,51,Male,Hyderabad,PhD,Finance,Accountant,27-05-2015,9,62200.0,Average,26,Active
+EMP0409,Suresh Mehta,39,Male,Mumbai,PhD,Sales,Sales Executive,28-11-2020,4,68400.0,Good,19,Terminated
+EMP0410,Manoj Rao,40,Male,Delhi,Diploma,Operations,Logistics Coordinator,29-10-2021,3,53800.0,Average,18,Active
+EMP0411,Pooja Verma,40,Female,Kolkata,Master's,Sales,Sales Manager,07-01-2015,9,47700.0,Poor,3,Terminated
+EMP0412,Lakshmi Kumar,35,Female,Kolkata,Bachelor's,Marketing,SEO Specialist,08-03-2022,2,52000.0,Average,2,Active
+EMP0413,Revathi Kumar,43,Female,Mumbai,Diploma,Engineering,DevOps Engineer,15-02-2023,1,126300.0,Excellent,10,Active
+EMP0414,Bhavana Mehta,30,Female,Kolkata,Diploma,Customer Support,Support Agent,28-09-2016,8,68000.0,Average,26,Active
+EMP0415,Nithya Rao,23,Female,Mumbai,Master's,Operations,Operations Manager,23-06-2021,3,78500.0,Average,8,Active
+EMP0416,Sowmya Singh,46,Female,Chennai,Master's,Customer Support,Support Agent,03-09-2021,3,36000.0,Average,8,Terminated
+EMP0417,Rajesh Mehta,35,Male,Chennai,PhD,Customer Support,Support Lead,17-12-2016,8,42500.0,Excellent,14,Active
+EMP0418,Karthik Iyer,42,Male,Pune,Master's,HR,HR Manager,18-08-2023,1,38000.0,Good,1,Active
+EMP0419,Arjun Nair,27,Male,Delhi,PhD,Engineering,Tech Lead,27-03-2020,4,58900.0,Average,24,Active
+EMP0420,Ananya Rajan,42,Female,Bangalore,Diploma,Marketing,SEO Specialist,11-07-2022,2,,Good,3,Active
+EMP0421,Karthik Singh,39,Male,Chennai,Master's,Marketing,SEO Specialist,25-11-2022,2,89900.0,Good,9,Active
+EMP0422,Priya Patel,25,Female,Mumbai,Bachelor's,Engineering,QA Engineer,21-04-2019,5,60400.0,Poor,22,Active
+EMP0423,Nithya Iyer,34,Female,Kolkata,Bachelor's,Marketing,SEO Specialist,23-06-2023,1,86600.0,Good,25,Active
+EMP0424,Kavya Pillai,51,Female,Hyderabad,Diploma,Operations,Logistics Coordinator,07-08-2017,7,50200.0,Average,5,Active
+EMP0425,Pooja Mehta,52,Female,Kolkata,Bachelor's,Engineering,Software Engineer,10-12-2018,6,121400.0,Good,11,Active
+EMP0426,Arun Bose,42,Male,Delhi,Bachelor's,Operations,Operations Analyst,20-11-2023,1,51400.0,Poor,13,Active
+EMP0427,Manoj Reddy,35,Male,Pune,Diploma,Engineering,DevOps Engineer,18-10-2023,1,108700.0,Average,7,Resigned
+EMP0428,Divya Das,42,Female,Delhi,Bachelor's,Finance,Auditor,29-12-2019,5,68700.0,Poor,3,Active
+EMP0429,Meera Mehta,25,Female,Pune,Bachelor's,Operations,Logistics Coordinator,10-06-2017,7,89000.0,Excellent,4,Active
+EMP0430,Ananya Rajan,41,Female,Chennai,PhD,Operations,Operations Manager,16-11-2019,5,83100.0,Excellent,19,Resigned
+EMP0431,Ravi Nair,25,Male,Kolkata,Bachelor's,Engineering,DevOps Engineer,20-11-2022,2,125900.0,Excellent,0,Active
+EMP0432,Sowmya Iyer,47,Female,Mumbai,Diploma,Operations,Operations Manager,18-11-2019,5,70400.0,Good,6,Active
+EMP0433,Saranya Reddy,30,Female,Pune,Master's,Sales,Account Manager,17-02-2015,9,56100.0,Excellent,28,Active
+EMP0434,Vikram Patel,51,Male,Kolkata,Diploma,Operations,Operations Manager,27-12-2021,3,46100.0,Poor,14,Resigned
+EMP0435,Nithya Kumar,37,Female,Hyderabad,PhD,Finance,Auditor,10-08-2019,5,90900.0,Excellent,22,Resigned
+EMP0436,Rahul Rao,39,Male,Hyderabad,Diploma,Operations,Logistics Coordinator,18-10-2020,4,41400.0,Excellent,20,Active
+EMP0437,Nikhil Pillai,25,Male,Hyderabad,PhD,Finance,Finance Manager,31-12-2020,4,47300.0,Poor,18,Resigned
+EMP0438,Kavya Patel,41,Female,Chennai,PhD,Engineering,Tech Lead,09-09-2015,9,145700.0,Good,21,Resigned
+EMP0439,Suresh Mehta,54,Male,Bangalore,Bachelor's,Engineering,Senior Engineer,16-10-2023,1,87400.0,,8,Resigned
+EMP0440,Deepak Patel,50,Male,Mumbai,PhD,Finance,Accountant,19-12-2016,8,89700.0,Good,25,Active
+EMP0441,Rahul Das,53,Male,Pune,Diploma,Customer Support,Support Agent,22-08-2023,1,51100.0,Poor,5,Terminated
+EMP0442,Priya Pillai,25,Female,Pune,Master's,Marketing,Marketing Analyst,15-03-2020,4,67000.0,Average,30,Active
+EMP0443,Sowmya Rao,38,Female,Hyderabad,Master's,HR,Payroll Specialist,12-12-2020,4,60600.0,Average,21,Active
+EMP0444,Vikram Menon,49,Male,Pune,PhD,Finance,Finance Manager,04-10-2018,6,81700.0,Excellent,18,Active
+EMP0445,Pradeep Pillai,55,Male,Chennai,PhD,Finance,Accountant,07-08-2022,2,65900.0,Excellent,26,Terminated
+EMP0446,Nikhil Mehta,40,Male,Delhi,PhD,Marketing,Content Strategist,01-03-2017,7,41100.0,Excellent,21,Active
+EMP0447,Pradeep Sharma,30,Male,Pune,Diploma,Engineering,Tech Lead,12-05-2022,2,138200.0,Good,5,Active
+EMP0448,Nikhil Mehta,42,Male,Hyderabad,PhD,Marketing,Marketing Manager,25-10-2016,8,91400.0,Average,12,Active
+EMP0449,Sneha Mehta,34,Female,Delhi,Diploma,Engineering,QA Engineer,31-12-2016,8,146700.0,Excellent,24,Active
+EMP0450,Siddharth Mehta,28,Male,Chennai,Bachelor's,Operations,Operations Manager,26-10-2015,9,49600.0,Average,28,Active
+EMP0451,Siddharth Kumar,39,Male,Pune,Master's,Operations,Operations Manager,07-11-2022,2,54200.0,Excellent,30,Resigned
+EMP0452,Saranya Rao,36,Female,Pune,Bachelor's,Customer Support,Support Agent,24-04-2019,5,60300.0,Average,9,Active
+EMP0453,Rajesh Singh,27,Male,Delhi,Diploma,Customer Support,Support Lead,12-07-2023,1,45800.0,Good,1,Active
+EMP0454,Aishwarya Reddy,53,Female,Mumbai,Bachelor's,Engineering,DevOps Engineer,04-02-2022,2,109200.0,Good,0,Active
+EMP0455,Lakshmi Sharma,41,Female,Chennai,Diploma,Customer Support,Customer Success Manager,27-12-2020,4,56600.0,Excellent,10,Active
+EMP0456,Karthik Verma,55,Male,Chennai,Diploma,Operations,Logistics Coordinator,09-08-2022,2,66800.0,Good,23,Active
+EMP0457,Bhavana Menon,37,Female,Kolkata,Master's,Finance,Financial Analyst,28-02-2015,9,78700.0,Excellent,25,Active
+EMP0458,Ravi Bose,53,Male,Pune,Master's,Engineering,Software Engineer,16-09-2015,9,88900.0,Average,12,Terminated
+EMP0459,Rajesh Bose,24,Male,Kolkata,Master's,Customer Support,Support Agent,06-10-2018,6,33600.0,Average,13,Active
+EMP0460,Manoj Rajan,30,Male,Chennai,Bachelor's,Finance,Financial Analyst,15-11-2023,1,,Excellent,0,Active
+EMP0461,Lakshmi Rao,30,Female,Mumbai,Master's,Customer Support,Support Lead,09-08-2016,8,55300.0,Poor,30,Active
+EMP0462,Pradeep Mehta,41,Male,Chennai,PhD,Finance,Financial Analyst,12-09-2019,5,48800.0,Good,16,Active
+EMP0463,Manoj Verma,35,Male,Kolkata,PhD,Operations,Logistics Coordinator,06-08-2015,9,49300.0,Good,30,Terminated
+EMP0464,Nikhil Menon,45,Male,Kolkata,PhD,Engineering,Software Engineer,08-05-2017,7,114100.0,Average,28,Resigned
+EMP0465,Siddharth Singh,23,Male,Hyderabad,Diploma,Sales,Sales Manager,10-10-2020,4,45200.0,Good,18,Terminated
+EMP0466,Ananya Verma,36,Female,Mumbai,Bachelor's,Engineering,DevOps Engineer,29-08-2017,7,156100.0,Good,2,Active
+EMP0467,Sneha Rajan,33,Female,Bangalore,Diploma,Finance,Auditor,10-03-2019,5,65100.0,Good,8,Terminated
+EMP0468,Suresh Patel,51,Male,Delhi,Diploma,Engineering,QA Engineer,02-12-2016,8,159300.0,Good,5,Active
+EMP0469,Deepak Singh,27,Male,Bangalore,Diploma,Customer Support,Support Agent,07-11-2020,4,60800.0,Poor,0,Active
+EMP0470,Karthik Iyer,31,Male,Kolkata,Bachelor's,HR,Recruiter,08-09-2019,5,35800.0,Poor,16,Terminated
+EMP0471,Revathi Verma,50,Female,Pune,Diploma,Operations,Operations Analyst,12-09-2017,7,46900.0,Excellent,13,Terminated
+EMP0472,Ananya Pillai,52,Female,Hyderabad,PhD,Engineering,Software Engineer,24-10-2016,8,153700.0,Excellent,24,Active
+EMP0473,Amit Bose,22,Male,Chennai,Bachelor's,Marketing,Marketing Manager,26-04-2019,5,103100.0,Average,9,Resigned
+EMP0474,Amit Pillai,43,Male,Hyderabad,Bachelor's,Engineering,Tech Lead,09-10-2020,4,143400.0,Excellent,11,Active
+EMP0475,Sneha Pillai,35,Female,Hyderabad,Master's,Finance,Financial Analyst,03-10-2018,6,80900.0,Excellent,23,Terminated
+EMP0476,Amit Rao,42,Male,Chennai,PhD,Customer Support,Support Agent,31-12-2017,7,71300.0,Poor,2,Active
+EMP0477,Manoj Rao,50,Male,Chennai,PhD,Finance,Finance Manager,21-12-2023,1,49500.0,Poor,12,Active
+EMP0478,Vikram Patel,31,Male,Hyderabad,Diploma,Marketing,Marketing Analyst,08-09-2016,8,99700.0,Excellent,21,Active
+EMP0479,Lakshmi Mehta,23,Female,Pune,PhD,Operations,Logistics Coordinator,13-02-2017,7,37900.0,Good,10,Resigned
+EMP0480,Pooja Das,55,Female,Mumbai,Diploma,Operations,Logistics Coordinator,19-02-2020,4,56600.0,Good,25,Active
+EMP0481,Revathi Bose,44,Female,Delhi,PhD,Engineering,Senior Engineer,11-02-2020,4,78900.0,Good,9,Terminated
+EMP0482,Rahul Rajan,42,Male,Delhi,Master's,Engineering,Software Engineer,11-12-2019,5,90400.0,Good,22,Active
+EMP0483,Sneha Iyer,41,Female,Bangalore,Bachelor's,HR,Recruiter,13-04-2015,9,,Good,4,Active
+EMP0484,Sowmya Rao,40,Female,Pune,Master's,Marketing,Marketing Manager,20-12-2023,1,74000.0,Poor,3,Active
+EMP0485,Nikhil Singh,23,Male,Bangalore,Diploma,Engineering,DevOps Engineer,04-12-2021,3,83100.0,Average,1,Active
+EMP0486,Amit Menon,34,Male,Hyderabad,Bachelor's,Customer Support,Support Lead,09-12-2015,9,71200.0,Excellent,6,Resigned
+EMP0487,Siddharth Pillai,31,Male,Bangalore,Diploma,Marketing,Marketing Manager,23-02-2019,5,66600.0,Excellent,11,Active
+EMP0488,Karthik Rao,50,Male,Kolkata,PhD,HR,Payroll Specialist,01-11-2016,8,88700.0,Poor,18,Active
+EMP0489,Pooja Bose,26,Female,Mumbai,Diploma,Finance,Finance Manager,29-12-2015,9,52900.0,Average,17,Active
+EMP0490,Karthik Patel,40,Male,Delhi,Diploma,Customer Support,Support Lead,22-06-2015,9,60100.0,Average,23,Active
+EMP0491,Rahul Nair,29,Male,Chennai,PhD,Marketing,Marketing Manager,05-09-2019,5,54300.0,Good,24,Active
+EMP0492,Deepak Rao,49,Male,Delhi,PhD,Marketing,Marketing Manager,16-01-2022,2,82900.0,Excellent,23,Active
+EMP0493,Deepak Kumar,51,Male,Hyderabad,Master's,Sales,Account Manager,03-01-2019,5,48700.0,Average,20,Active
+EMP0494,Kavya Singh,54,Female,Kolkata,Master's,Operations,Operations Analyst,06-08-2023,1,72000.0,Excellent,5,Resigned
+EMP0495,Kavya Pillai,45,Female,Mumbai,Bachelor's,Operations,Logistics Coordinator,28-12-2020,4,72900.0,Good,16,Active
+EMP0496,Meera Menon,35,Female,Hyderabad,Master's,Sales,Sales Executive,23-08-2020,4,53000.0,Excellent,29,Active
+EMP0497,Manoj Iyer,30,Male,Bangalore,Diploma,Marketing,SEO Specialist,13-09-2021,3,72900.0,Good,0,Terminated
+EMP0498,Ravi Rao,41,Male,Kolkata,Master's,Sales,Sales Manager,09-05-2017,7,48200.0,,25,Terminated
+EMP0499,Revathi Reddy,28,Female,Chennai,Bachelor's,Engineering,Senior Engineer,23-11-2023,1,138000.0,Excellent,29,Active
+EMP0500,Amit Sharma,35,Male,Kolkata,Master's,Customer Support,Support Agent,26-01-2017,7,52000.0,Excellent,23,Active
+EMP0501,Meera Patel,37,Female,Mumbai,Bachelor's,Customer Support,Customer Success Manager,10-02-2016,8,38600.0,Good,30,Terminated
+EMP0502,Pradeep Sharma,45,Male,Hyderabad,Master's,Sales,Business Development Rep,06-12-2019,5,82700.0,Good,13,Active
+EMP0503,Amit Iyer,29,Male,Pune,Master's,Engineering,QA Engineer,23-07-2020,4,154900.0,Average,1,Resigned
+EMP0504,Kavya Mehta,50,Female,Kolkata,Master's,Finance,Finance Manager,18-03-2021,3,96700.0,Poor,2,Active
+EMP0505,Sneha Kumar,28,Female,Mumbai,Diploma,Operations,Operations Manager,30-11-2019,5,73500.0,Excellent,12,Active
+EMP0506,Pradeep Menon,45,Male,Mumbai,Master's,Sales,Sales Executive,19-10-2018,6,58400.0,Poor,26,Active
+EMP0507,Revathi Verma,47,Female,Kolkata,PhD,Customer Support,Customer Success Manager,02-05-2020,4,57500.0,Average,14,Active
+EMP0508,Ananya Pillai,28,Female,Hyderabad,Bachelor's,Sales,Sales Executive,07-10-2015,9,84600.0,Excellent,19,Active
+EMP0509,Amit Sharma,53,Male,Delhi,Diploma,Operations,Logistics Coordinator,07-04-2017,7,62200.0,Poor,8,Active
+EMP0510,Amit Kumar,46,Male,Chennai,Diploma,HR,HR Executive,12-07-2018,6,63100.0,Poor,5,Active
+EMP0511,Bhavana Rao,49,Female,Delhi,Master's,Sales,Business Development Rep,03-07-2018,6,89700.0,Poor,21,Active
+EMP0512,Pooja Singh,54,Female,Pune,Bachelor's,Customer Support,Support Agent,23-05-2019,5,49800.0,Poor,11,Resigned
+EMP0513,Arjun Das,45,Male,Chennai,PhD,Engineering,Senior Engineer,28-04-2023,1,127100.0,Average,13,Active
+EMP0514,Priya Pillai,37,Female,Chennai,PhD,Sales,Sales Manager,24-08-2021,3,46300.0,Excellent,10,Active
+EMP0515,Manoj Pillai,54,Male,Chennai,Diploma,Customer Support,Support Lead,28-12-2017,7,39800.0,Poor,10,Resigned
+EMP0516,Amit Mehta,43,Male,Bangalore,Diploma,Engineering,Senior Engineer,21-08-2020,4,142300.0,Good,11,Resigned
+EMP0517,Ravi Bose,40,Male,Delhi,PhD,Finance,Accountant,14-07-2015,9,94000.0,Poor,23,Active
+EMP0518,Deepak Iyer,55,Male,Kolkata,Diploma,Marketing,Marketing Analyst,16-10-2019,5,54800.0,Excellent,9,Terminated
+EMP0519,Ananya Reddy,54,Female,Pune,Diploma,HR,HR Manager,13-07-2022,2,67600.0,Excellent,16,Terminated
+EMP0520,Nikhil Bose,39,Male,Mumbai,Diploma,Operations,Operations Manager,07-05-2021,3,83000.0,Excellent,11,Resigned
+EMP0521,Saranya Reddy,26,Female,Pune,Master's,HR,HR Manager,17-08-2019,5,52900.0,Good,19,Active
+EMP0522,Karthik Kumar,51,Male,Chennai,Diploma,Sales,Account Manager,12-04-2021,3,104100.0,Poor,6,Terminated
+EMP0523,Revathi Verma,24,Female,Delhi,Diploma,Marketing,Content Strategist,10-10-2023,1,36900.0,Excellent,9,Active
+EMP0524,Bhavana Iyer,27,Female,Pune,Diploma,Operations,Logistics Coordinator,14-02-2023,1,40200.0,Excellent,16,Resigned
+EMP0525,Pooja Menon,29,Female,Mumbai,PhD,Engineering,Senior Engineer,10-09-2018,6,134400.0,Good,4,Active
+EMP0526,Pooja Reddy,53,Female,Pune,PhD,Marketing,Marketing Analyst,05-11-2022,2,44700.0,Poor,7,Active
+EMP0527,Rajesh Mehta,41,Male,Kolkata,Bachelor's,Operations,Operations Manager,28-03-2022,2,70800.0,Excellent,21,Terminated
+EMP0528,Sowmya Rao,37,Female,Chennai,Diploma,Marketing,Marketing Analyst,11-05-2019,5,42000.0,Average,29,Active
+EMP0529,Ravi Menon,42,Male,Hyderabad,Diploma,Sales,Business Development Rep,08-11-2023,1,38300.0,Excellent,23,Active
+EMP0530,Bhavana Menon,32,Female,Pune,PhD,Customer Support,Support Agent,04-09-2020,4,34200.0,Poor,26,Resigned
+EMP0531,Amit Kumar,33,Male,Mumbai,Diploma,Operations,Logistics Coordinator,15-11-2023,1,72800.0,Excellent,20,Active
+EMP0532,Rahul Rajan,48,Male,Pune,PhD,Finance,Accountant,24-01-2020,4,105800.0,Average,18,Active
+EMP0533,Vikram Reddy,47,Male,Pune,Diploma,Marketing,Content Strategist,25-05-2021,3,51300.0,Excellent,19,Resigned
+EMP0534,Ananya Nair,25,Female,Chennai,Diploma,Operations,Operations Analyst,06-12-2021,3,63300.0,Average,30,Active
+EMP0535,Arjun Rao,51,Male,Kolkata,Diploma,Finance,Auditor,30-04-2016,8,85100.0,Good,26,Active
+EMP0536,Lakshmi Patel,35,Female,Hyderabad,PhD,HR,Recruiter,24-02-2023,1,75300.0,Poor,25,Active
+EMP0537,Ananya Das,45,Female,Pune,Diploma,HR,Recruiter,18-12-2015,9,43800.0,Good,12,Active
+EMP0538,Aishwarya Das,28,Female,Delhi,Bachelor's,Marketing,Marketing Analyst,02-08-2015,9,65600.0,Poor,30,Active
+EMP0539,Arjun Nair,41,Male,Mumbai,Diploma,Finance,Auditor,12-07-2022,2,90200.0,Excellent,8,Resigned
+EMP0540,Bhavana Mehta,42,Female,Mumbai,Diploma,Sales,Sales Executive,03-08-2016,8,58000.0,Average,15,Active
+EMP0541,Bhavana Reddy,38,Female,Hyderabad,PhD,Marketing,SEO Specialist,20-11-2019,5,97700.0,Average,24,Terminated
+EMP0542,Priya Rajan,36,Female,Hyderabad,Master's,Sales,Sales Executive,27-05-2015,9,75100.0,Good,13,Terminated
+EMP0543,Priya Mehta,51,Female,Bangalore,Diploma,Marketing,Marketing Manager,05-04-2016,8,106200.0,Good,2,Active
+EMP0544,Pradeep Singh,35,Male,Kolkata,Bachelor's,Customer Support,Support Lead,24-11-2020,4,42200.0,Excellent,15,Active
+EMP0545,Suresh Pillai,47,Male,Chennai,PhD,Operations,Operations Analyst,15-08-2021,3,40400.0,Good,14,Active
+EMP0546,Sowmya Nair,43,Female,Kolkata,Bachelor's,Finance,Financial Analyst,11-05-2022,2,101700.0,Good,1,Active
+EMP0547,Pradeep Sharma,27,Male,Chennai,Diploma,Finance,Auditor,11-11-2017,7,70300.0,Poor,27,Active
+EMP0548,Kavya Pillai,31,Female,Delhi,Bachelor's,Customer Support,Customer Success Manager,07-05-2018,6,65500.0,Average,4,Terminated
+EMP0549,Shreya Rajan,46,Female,Kolkata,Diploma,HR,Payroll Specialist,04-01-2018,6,77300.0,Poor,13,Active
+EMP0550,Sowmya Reddy,54,Female,Delhi,PhD,Engineering,Software Engineer,13-03-2020,4,142500.0,Good,20,Active
+EMP0551,Lakshmi Sharma,41,Female,Delhi,Master's,Customer Support,Support Lead,07-06-2016,8,52800.0,Poor,1,Active
+EMP0552,Sanjay Reddy,51,Male,Chennai,PhD,HR,HR Executive,26-12-2018,6,56900.0,Excellent,3,Resigned
+EMP0553,Ravi Reddy,48,Male,Hyderabad,PhD,Engineering,Software Engineer,09-07-2018,6,138900.0,Poor,19,Terminated
+EMP0554,Karthik Patel,38,Male,Chennai,Bachelor's,Engineering,Tech Lead,12-11-2019,5,122700.0,Excellent,0,Active
+EMP0555,Saranya Pillai,53,Female,Pune,PhD,Operations,Logistics Coordinator,08-12-2021,3,88600.0,Average,30,Terminated
+EMP0556,Divya Patel,34,Female,Hyderabad,Bachelor's,Sales,Sales Executive,07-03-2015,9,88600.0,Excellent,20,Active
+EMP0557,Vikram Nair,31,Male,Pune,Diploma,Customer Support,Support Lead,25-09-2019,5,30100.0,Good,22,Active
+EMP0558,Ravi Mehta,34,Male,Chennai,PhD,Finance,Accountant,21-05-2021,3,93200.0,Average,20,Active
+EMP0559,Saranya Mehta,40,Female,Pune,Bachelor's,Operations,Logistics Coordinator,19-06-2020,4,62200.0,Poor,1,Active
+EMP0560,Shreya Sharma,52,Female,Pune,Bachelor's,Marketing,Marketing Manager,19-07-2020,4,,Average,13,Active
+EMP0561,Manoj Iyer,54,Male,Bangalore,Master's,HR,Recruiter,04-08-2021,3,78500.0,Poor,23,Active
+EMP0562,Revathi Mehta,35,Female,Mumbai,PhD,Customer Support,Support Agent,30-09-2022,2,34400.0,Poor,6,Active
+EMP0563,Pooja Nair,25,Female,Mumbai,Bachelor's,Sales,Sales Manager,09-01-2019,5,97900.0,Average,5,Terminated
+EMP0564,Amit Sharma,29,Male,Bangalore,Master's,Marketing,Marketing Manager,09-05-2016,8,79500.0,Poor,25,Active
+EMP0565,Bhavana Patel,54,Female,Chennai,Bachelor's,Customer Support,Customer Success Manager,03-12-2022,2,31100.0,Poor,25,Active
+EMP0566,Ravi Singh,28,Male,Pune,Master's,Engineering,Tech Lead,24-01-2022,2,67300.0,Average,9,Active
+EMP0567,Aishwarya Bose,45,Female,Kolkata,PhD,Engineering,Senior Engineer,18-07-2016,8,,Poor,24,Active
+EMP0568,Meera Nair,27,Female,Kolkata,PhD,Finance,Accountant,06-03-2019,5,100600.0,Good,24,Active
+EMP0569,Amit Reddy,51,Male,Kolkata,PhD,HR,Payroll Specialist,02-05-2015,9,,Excellent,16,Terminated
+EMP0570,Lakshmi Verma,25,Female,Chennai,Diploma,Sales,Business Development Rep,07-07-2023,1,39300.0,Good,20,Resigned
+EMP0571,Lakshmi Reddy,41,Female,Hyderabad,PhD,Operations,Logistics Coordinator,10-11-2018,6,,Good,14,Terminated
+EMP0572,Aishwarya Iyer,47,Female,Pune,Master's,Customer Support,Customer Success Manager,20-05-2018,6,34000.0,Average,23,Active
+EMP0573,Ananya Sharma,55,Female,Delhi,PhD,Finance,Finance Manager,28-06-2023,1,61500.0,Excellent,8,Resigned
+EMP0574,Shreya Sharma,45,Female,Kolkata,PhD,Operations,Operations Analyst,12-01-2022,2,65700.0,Excellent,20,Active
+EMP0575,Manoj Iyer,44,Male,Hyderabad,PhD,Sales,Sales Manager,11-03-2018,6,90500.0,Good,16,Terminated
+EMP0576,Ravi Verma,28,Male,Chennai,Master's,Marketing,Marketing Manager,24-12-2022,2,65600.0,Excellent,13,Active
+EMP0577,Divya Iyer,47,Female,Pune,Diploma,Operations,Logistics Coordinator,16-12-2017,7,,Poor,29,Active
+EMP0578,Saranya Patel,53,Female,Mumbai,Diploma,Sales,Sales Manager,13-06-2016,8,114000.0,Excellent,14,Terminated
+EMP0579,Bhavana Sharma,29,Female,Bangalore,Bachelor's,Finance,Auditor,22-02-2019,5,80900.0,Good,9,Active
+EMP0580,Priya Verma,48,Female,Kolkata,Bachelor's,Sales,Sales Manager,03-06-2018,6,99700.0,Good,23,Active
+EMP0581,Divya Bose,52,Female,Kolkata,PhD,Engineering,QA Engineer,06-05-2021,3,,Poor,23,Active
+EMP0582,Sanjay Pillai,50,Male,Mumbai,Master's,HR,Payroll Specialist,01-03-2023,1,52000.0,Poor,28,Active
+EMP0583,Aishwarya Nair,32,Female,Pune,Bachelor's,Operations,Operations Analyst,31-05-2021,3,77100.0,Average,3,Resigned
+EMP0584,Deepak Singh,54,Male,Bangalore,Bachelor's,Sales,Business Development Rep,07-05-2016,8,90900.0,Good,25,Active
+EMP0585,Divya Verma,47,Female,Hyderabad,Bachelor's,Finance,Finance Manager,06-07-2020,4,47800.0,Poor,0,Active
+EMP0586,Divya Sharma,32,Female,Bangalore,PhD,Engineering,Tech Lead,12-08-2016,8,82100.0,Excellent,30,Active
+EMP0587,Sneha Kumar,41,Female,Bangalore,Diploma,Operations,Operations Analyst,09-02-2016,8,57300.0,Poor,12,Active
+EMP0588,Karthik Rajan,37,Male,Chennai,Diploma,Customer Support,Customer Success Manager,14-09-2020,4,63200.0,Excellent,10,Active
+EMP0589,Priya Reddy,23,Female,Kolkata,PhD,Operations,Operations Analyst,19-03-2021,3,74100.0,Excellent,17,Active
+EMP0590,Pooja Sharma,54,Female,Delhi,Master's,Customer Support,Customer Success Manager,12-10-2023,1,35600.0,Good,30,Active
+EMP0591,Priya Kumar,40,Female,Bangalore,Master's,Customer Support,Support Lead,03-01-2015,10,43800.0,Average,26,Resigned
+EMP0592,Deepak Bose,24,Male,Pune,Master's,Finance,Finance Manager,16-04-2023,1,50300.0,Excellent,3,Active
+EMP0593,Bhavana Reddy,43,Female,Pune,PhD,Sales,Account Manager,11-06-2023,1,82800.0,Average,10,Active
+EMP0594,Priya Menon,22,Female,Delhi,Diploma,Operations,Operations Analyst,18-01-2015,9,47500.0,Good,28,Active
+EMP0595,Shreya Sharma,26,Female,Kolkata,Bachelor's,Customer Support,Customer Success Manager,13-07-2022,2,57900.0,Excellent,12,Active
+EMP0596,Ravi Verma,22,Male,Mumbai,Bachelor's,Customer Support,Customer Success Manager,10-03-2020,4,,Poor,23,Active
+EMP0597,Ananya Sharma,41,Female,Hyderabad,Master's,Customer Support,Customer Success Manager,17-08-2017,7,66100.0,Excellent,28,Active
+EMP0598,Karthik Bose,29,Male,Mumbai,PhD,Operations,Operations Manager,20-05-2021,3,67300.0,Good,21,Resigned
+EMP0599,Vikram Das,30,Male,Kolkata,PhD,Sales,Sales Executive,23-05-2021,3,,Average,21,Active
+EMP0600,Sowmya Singh,49,Female,Pune,Bachelor's,HR,HR Executive,16-08-2018,6,66300.0,Average,16,Active
+EMP0601,Siddharth Rao,39,Male,Mumbai,Diploma,Sales,Sales Executive,20-12-2020,4,69000.0,Excellent,10,Active
+EMP0602,Pradeep Rajan,26,Male,Pune,Master's,Operations,Operations Manager,17-03-2017,7,49000.0,Average,20,Active
+EMP0603,Deepak Verma,38,Male,Kolkata,Master's,Operations,Operations Manager,17-03-2016,8,68900.0,Average,10,Active
+EMP0604,Amit Das,28,Male,Hyderabad,Diploma,Finance,Auditor,29-06-2021,3,58400.0,Excellent,10,Active
+EMP0605,Arjun Menon,25,Male,Chennai,PhD,Customer Support,Support Lead,06-11-2021,3,55200.0,Excellent,17,Terminated
+EMP0606,Divya Das,36,Female,Delhi,Bachelor's,Customer Support,Support Lead,01-02-2020,4,56000.0,Poor,3,Resigned
+EMP0607,Manoj Singh,28,Male,Kolkata,Bachelor's,Marketing,Content Strategist,20-02-2015,9,91600.0,Excellent,26,Resigned
+EMP0608,Meera Reddy,33,Female,Delhi,Master's,HR,Payroll Specialist,17-07-2016,8,37900.0,Good,13,Active
+EMP0609,Kavya Das,31,Female,Delhi,Diploma,Finance,Accountant,18-06-2018,6,91500.0,Average,18,Active
+EMP0610,Sanjay Bose,25,Male,Bangalore,Diploma,Customer Support,Customer Success Manager,09-11-2018,6,43300.0,Good,6,Active
+EMP0611,Nithya Rao,41,Female,Hyderabad,Diploma,Marketing,SEO Specialist,08-09-2018,6,49900.0,Poor,7,Active
+EMP0612,Manoj Das,52,Male,Kolkata,PhD,Sales,Sales Manager,20-04-2023,1,60600.0,Poor,0,Active
+EMP0613,Sanjay Sharma,50,Male,Mumbai,Master's,Sales,Account Manager,29-01-2022,2,75900.0,Excellent,6,Active
+EMP0614,Aishwarya Patel,33,Female,Kolkata,Master's,Marketing,Content Strategist,30-03-2015,9,55900.0,Excellent,21,Active
+EMP0615,Rajesh Menon,51,Male,Kolkata,Master's,Sales,Account Manager,23-02-2019,5,94400.0,Good,19,Resigned
+EMP0616,Vikram Patel,34,Male,Mumbai,Diploma,Sales,Sales Manager,15-10-2022,2,61800.0,Poor,29,Terminated
+EMP0617,Ravi Singh,42,Male,Delhi,Master's,Marketing,Content Strategist,07-08-2015,9,85900.0,Good,28,Resigned
+EMP0618,Revathi Pillai,32,Female,Hyderabad,Diploma,Finance,Financial Analyst,05-06-2023,1,108000.0,Poor,5,Resigned
+EMP0619,Aishwarya Mehta,47,Female,Hyderabad,Bachelor's,HR,HR Manager,28-04-2017,7,50800.0,Poor,6,Active
+EMP0620,Siddharth Bose,27,Male,Bangalore,Master's,Marketing,SEO Specialist,06-06-2023,1,41600.0,Poor,7,Resigned
+EMP0621,Lakshmi Mehta,48,Female,Mumbai,PhD,HR,Payroll Specialist,30-07-2020,4,55000.0,Poor,14,Active
+EMP0622,Bhavana Sharma,39,Female,Delhi,Master's,Marketing,Marketing Analyst,08-02-2016,8,47900.0,Average,6,Active
+EMP0623,Kavya Rao,39,Female,Kolkata,Master's,Customer Support,Customer Success Manager,30-11-2022,2,38000.0,Average,9,Active
+EMP0624,Lakshmi Bose,52,Female,Mumbai,Master's,Finance,Financial Analyst,17-06-2019,5,74600.0,Good,16,Active
+EMP0625,Aishwarya Bose,27,Female,Hyderabad,PhD,HR,HR Manager,08-02-2017,7,71600.0,Poor,14,Active
+EMP0626,Deepak Bose,22,Male,Hyderabad,Diploma,Sales,Account Manager,22-05-2022,2,92100.0,Average,13,Active
+EMP0627,Meera Das,24,Female,Mumbai,Master's,Engineering,Tech Lead,21-09-2016,8,106600.0,Poor,30,Active
+EMP0628,Manoj Sharma,41,Male,Kolkata,Bachelor's,Marketing,Marketing Manager,03-12-2016,8,56900.0,Good,22,Active
+EMP0629,Vikram Menon,35,Male,Chennai,Master's,HR,HR Manager,07-04-2018,6,82700.0,Excellent,11,Active
+EMP0630,Lakshmi Patel,48,Female,Kolkata,Diploma,Engineering,Senior Engineer,02-05-2023,1,60300.0,Good,6,Active
+EMP0631,Sneha Das,34,Female,Chennai,Diploma,Finance,Finance Manager,02-02-2018,6,69500.0,Good,26,Active
+EMP0632,Bhavana Das,51,Female,Pune,Bachelor's,HR,Payroll Specialist,08-04-2023,1,37100.0,Poor,26,Active
+EMP0633,Arun Rajan,51,Male,Pune,Diploma,Sales,Business Development Rep,23-05-2022,2,50900.0,Excellent,30,Active
+EMP0634,Suresh Menon,40,Male,Hyderabad,Bachelor's,Operations,Logistics Coordinator,30-10-2022,2,81600.0,Good,24,Active
+EMP0635,Amit Sharma,48,Male,Chennai,Diploma,Finance,Finance Manager,06-11-2016,8,80500.0,Excellent,2,Active
+EMP0636,Lakshmi Iyer,34,Female,Mumbai,Diploma,Operations,Operations Manager,04-06-2015,9,39800.0,Excellent,10,Terminated
+EMP0637,Divya Sharma,50,Female,Delhi,Master's,Finance,Accountant,12-04-2020,4,79900.0,Good,3,Active
+EMP0638,Sneha Sharma,39,Female,Chennai,Master's,Operations,Operations Analyst,10-12-2019,5,57800.0,Good,28,Terminated
+EMP0639,Ravi Pillai,28,Male,Chennai,Diploma,Customer Support,Customer Success Manager,28-09-2022,2,48000.0,Excellent,1,Resigned
+EMP0640,Rajesh Menon,27,Male,Pune,Bachelor's,Sales,Sales Manager,24-09-2019,5,39500.0,Average,21,Active
+EMP0641,Amit Bose,32,Male,Bangalore,Master's,Customer Support,Customer Success Manager,30-06-2015,9,66200.0,Excellent,17,Active
+EMP0642,Lakshmi Sharma,28,Female,Bangalore,PhD,Sales,Sales Manager,17-08-2018,6,49600.0,Poor,0,Terminated
+EMP0643,Nikhil Bose,24,Male,Pune,Bachelor's,Marketing,SEO Specialist,14-06-2017,7,69800.0,Poor,17,Active
+EMP0644,Suresh Sharma,46,Male,Hyderabad,Master's,Finance,Finance Manager,22-09-2018,6,73800.0,Average,2,Terminated
+EMP0645,Lakshmi Singh,36,Female,Mumbai,Bachelor's,Operations,Logistics Coordinator,10-08-2017,7,43700.0,Excellent,23,Active
+EMP0646,Arjun Patel,40,Male,Pune,Master's,Marketing,Marketing Manager,13-09-2016,8,67000.0,Excellent,19,Active
+EMP0647,Sneha Nair,55,Female,Kolkata,Diploma,Marketing,Marketing Analyst,08-04-2022,2,90400.0,Excellent,23,Active
+EMP0648,Siddharth Menon,36,Male,Chennai,Diploma,Operations,Operations Analyst,05-11-2020,4,54600.0,Poor,2,Terminated
+EMP0649,Arjun Pillai,30,Male,Delhi,Bachelor's,Sales,Sales Manager,12-12-2016,8,86800.0,Good,2,Active
+EMP0650,Pradeep Rajan,33,Male,Mumbai,Master's,Sales,Business Development Rep,26-05-2018,6,63800.0,Poor,8,Terminated
+EMP0651,Lakshmi Reddy,50,Female,Chennai,Diploma,Sales,Business Development Rep,31-08-2020,4,80500.0,Good,24,Active
+EMP0652,Nithya Singh,38,Female,Delhi,Diploma,Sales,Sales Manager,14-03-2020,4,60800.0,Average,19,Active
+EMP0653,Ananya Patel,22,Female,Bangalore,PhD,Sales,Sales Executive,05-07-2020,4,66900.0,Poor,12,Terminated
+EMP0654,Arun Menon,46,Male,Pune,Master's,Engineering,Software Engineer,06-03-2017,7,114300.0,Average,15,Resigned
+EMP0655,Nikhil Reddy,37,Male,Pune,Diploma,HR,Recruiter,22-05-2015,9,69800.0,Excellent,20,Terminated
+EMP0656,Suresh Rajan,22,Male,Pune,Bachelor's,Finance,Accountant,24-08-2023,1,53900.0,Poor,18,Active
+EMP0657,Siddharth Reddy,38,Male,Bangalore,PhD,Sales,Business Development Rep,12-08-2020,4,104800.0,Poor,23,Resigned
+EMP0658,Vikram Pillai,31,Male,Mumbai,PhD,Finance,Finance Manager,25-05-2023,1,68800.0,Average,26,Active
+EMP0659,Shreya Reddy,49,Female,Hyderabad,Master's,Operations,Operations Manager,23-12-2016,8,61600.0,Good,5,Active
+EMP0660,Rahul Rajan,34,Male,Mumbai,PhD,Engineering,Senior Engineer,02-08-2019,5,116700.0,Excellent,2,Terminated
+EMP0661,Divya Iyer,37,Female,Bangalore,Diploma,Engineering,Tech Lead,10-06-2020,4,141000.0,Excellent,24,Active
+EMP0662,Vikram Rajan,46,Male,Bangalore,PhD,Finance,Financial Analyst,13-06-2020,4,106800.0,Poor,21,Active
+EMP0663,Rajesh Pillai,25,Male,Hyderabad,PhD,HR,Payroll Specialist,14-09-2018,6,39600.0,Poor,23,Terminated
+EMP0664,Deepak Sharma,39,Male,Hyderabad,Master's,Customer Support,Customer Success Manager,18-02-2019,5,63400.0,Poor,21,Resigned
+EMP0665,Priya Pillai,42,Female,Delhi,Diploma,Marketing,Marketing Analyst,14-08-2017,7,85200.0,Poor,25,Terminated
+EMP0666,Sowmya Bose,46,Female,Delhi,PhD,Operations,Operations Analyst,22-10-2021,3,48700.0,Good,25,Resigned
+EMP0667,Manoj Verma,51,Male,Mumbai,Master's,Engineering,DevOps Engineer,02-01-2020,5,72600.0,Good,5,Active
+EMP0668,Vikram Reddy,32,Male,Bangalore,PhD,Operations,Operations Analyst,20-04-2019,5,85600.0,Good,21,Terminated
+EMP0669,Nikhil Patel,27,Male,Pune,PhD,Finance,Auditor,05-07-2017,7,61200.0,Average,23,Active
+EMP0670,Revathi Rajan,29,Female,Delhi,PhD,Sales,Account Manager,26-12-2015,9,48400.0,Average,29,Terminated
+EMP0671,Sneha Bose,22,Female,Hyderabad,PhD,Marketing,Marketing Manager,11-09-2015,9,88000.0,Good,10,Active
+EMP0672,Sanjay Pillai,28,Male,Kolkata,Diploma,Finance,Accountant,07-02-2015,9,110700.0,Good,7,Active
+EMP0673,Sneha Rao,24,Female,Kolkata,PhD,Operations,Logistics Coordinator,19-06-2018,6,74400.0,Excellent,22,Active
+EMP0674,Manoj Nair,25,Male,Kolkata,PhD,Operations,Operations Manager,17-09-2016,8,100000.0,Good,7,Terminated
+EMP0675,Ravi Mehta,41,Male,Pune,Master's,Operations,Operations Manager,30-03-2015,9,77600.0,Average,15,Active
+EMP0676,Divya Singh,40,Female,Bangalore,Master's,Operations,Operations Manager,11-11-2022,2,68500.0,Excellent,24,Active
+EMP0677,Ravi Menon,51,Male,Mumbai,Master's,Operations,Operations Manager,22-06-2021,3,43200.0,Poor,6,Active
+EMP0678,Rajesh Rao,28,Male,Chennai,Master's,Customer Support,Customer Success Manager,23-03-2019,5,62400.0,Good,11,Active
+EMP0679,Vikram Singh,49,Male,Chennai,Master's,Operations,Operations Manager,12-01-2022,2,80000.0,Good,7,Active
+EMP0680,Nikhil Rao,51,Male,Chennai,Diploma,HR,HR Executive,01-02-2018,6,82500.0,Poor,3,Active
+EMP0681,Arjun Das,39,Male,Pune,Bachelor's,Finance,Auditor,28-11-2023,1,65000.0,Poor,13,Terminated
+EMP0682,Divya Rao,33,Female,Delhi,Diploma,Customer Support,Customer Success Manager,10-11-2022,2,28900.0,Poor,26,Active
+EMP0683,Amit Verma,33,Male,Chennai,Master's,Sales,Sales Executive,22-01-2015,9,84100.0,Average,4,Active
+EMP0684,Sanjay Nair,27,Male,Pune,Bachelor's,Customer Support,Support Agent,04-09-2020,4,49500.0,Good,0,Active
+EMP0685,Sowmya Singh,53,Female,Chennai,PhD,HR,Recruiter,10-11-2020,4,60000.0,Good,21,Terminated
+EMP0686,Rahul Nair,30,Male,Delhi,Master's,Customer Support,Support Agent,20-08-2021,3,51700.0,Good,13,Terminated
+EMP0687,Sowmya Menon,51,Female,Mumbai,Bachelor's,Sales,Business Development Rep,07-11-2017,7,88900.0,Good,2,Resigned
+EMP0688,Pradeep Iyer,48,Male,Mumbai,Master's,Finance,Accountant,19-07-2018,6,104500.0,Excellent,2,Resigned
+EMP0689,Divya Iyer,45,Female,Chennai,PhD,Operations,Operations Analyst,22-09-2023,1,48700.0,Good,3,Active
+EMP0690,Divya Verma,55,Female,Delhi,PhD,Engineering,Senior Engineer,08-08-2021,3,116300.0,Average,27,Terminated
+EMP0691,Siddharth Kumar,46,Male,Delhi,Master's,Sales,Account Manager,14-11-2018,6,99200.0,Poor,4,Active
+EMP0692,Nikhil Patel,39,Male,Delhi,Bachelor's,Sales,Business Development Rep,19-02-2023,1,78100.0,Good,13,Terminated
+EMP0693,Revathi Mehta,39,Female,Hyderabad,Diploma,Finance,Finance Manager,02-11-2020,4,74500.0,Excellent,24,Active
+EMP0694,Vikram Rao,32,Male,Hyderabad,Bachelor's,Sales,Sales Executive,13-12-2015,9,93500.0,Poor,21,Active
+EMP0695,Pooja Singh,29,Female,Hyderabad,Diploma,Operations,Logistics Coordinator,26-02-2015,9,78400.0,Excellent,22,Terminated
+EMP0696,Deepak Mehta,33,Male,Hyderabad,Bachelor's,Sales,Sales Manager,12-02-2019,5,93900.0,Average,15,Active
+EMP0697,Rajesh Menon,29,Male,Chennai,PhD,Operations,Operations Analyst,10-05-2018,6,68300.0,Average,23,Active
+EMP0698,Bhavana Menon,24,Female,Delhi,Diploma,Operations,Logistics Coordinator,05-12-2021,3,63800.0,Average,14,Active
+EMP0699,Rajesh Menon,47,Male,Chennai,PhD,Operations,Operations Analyst,06-02-2015,9,49100.0,Poor,16,Active
+EMP0700,Siddharth Mehta,38,Male,Hyderabad,Master's,Engineering,Senior Engineer,11-04-2020,4,106900.0,Average,28,Active
+EMP0701,Manoj Pillai,32,Male,Mumbai,Master's,Customer Support,Support Lead,19-12-2018,6,56500.0,Average,3,Terminated
+EMP0702,Lakshmi Rao,32,Female,Hyderabad,Master's,Marketing,Marketing Analyst,17-05-2020,4,82800.0,Excellent,17,Active
+EMP0703,Rajesh Verma,54,Male,Mumbai,Diploma,Customer Support,Support Lead,22-06-2016,8,38000.0,Excellent,11,Active
+EMP0704,Arjun Pillai,49,Male,Chennai,Bachelor's,Customer Support,Support Lead,15-11-2019,5,61900.0,Average,24,Active
+EMP0705,Karthik Nair,38,Male,Kolkata,Master's,Customer Support,Support Agent,22-06-2022,2,54900.0,Poor,25,Terminated
+EMP0706,Karthik Bose,36,Male,Mumbai,Bachelor's,Finance,Accountant,25-06-2016,8,,Average,13,Active
+EMP0707,Arun Reddy,36,Male,Hyderabad,Master's,Finance,Finance Manager,08-10-2018,6,104700.0,Excellent,20,Resigned
+EMP0708,Kavya Iyer,37,Female,Pune,PhD,Operations,Operations Manager,14-07-2015,9,47200.0,Excellent,23,Active
+EMP0709,Bhavana Das,33,Female,Chennai,PhD,Engineering,QA Engineer,05-07-2020,4,,Average,21,Active
+EMP0710,Rajesh Iyer,55,Male,Hyderabad,PhD,Operations,Operations Manager,02-09-2017,7,80100.0,Good,2,Resigned
+EMP0711,Arjun Das,34,Male,Pune,Diploma,Operations,Operations Analyst,09-02-2016,8,47900.0,Average,15,Active
+EMP0712,Arjun Patel,38,Male,Chennai,PhD,Sales,Business Development Rep,08-02-2019,5,73300.0,Excellent,15,Active
+EMP0713,Rahul Das,40,Male,Kolkata,Bachelor's,Marketing,Content Strategist,08-05-2021,3,44700.0,Good,12,Terminated
+EMP0714,Rahul Mehta,46,Male,Mumbai,Diploma,Customer Support,Customer Success Manager,30-06-2019,5,47400.0,Good,18,Active
+EMP0715,Shreya Rao,38,Female,Chennai,PhD,Operations,Logistics Coordinator,21-06-2017,7,63100.0,Average,5,Resigned
+EMP0716,Priya Pillai,30,Female,Delhi,PhD,Sales,Account Manager,13-11-2023,1,,Good,3,Active
+EMP0717,Meera Sharma,38,Female,Pune,Master's,Operations,Logistics Coordinator,31-07-2019,5,,Average,26,Active
+EMP0718,Sneha Nair,28,Female,Mumbai,Diploma,Engineering,Tech Lead,02-05-2022,2,87300.0,Good,10,Active
+EMP0719,Sneha Mehta,45,Female,Mumbai,Master's,Sales,Business Development Rep,16-05-2020,4,47200.0,Good,26,Active
+EMP0720,Aishwarya Patel,23,Female,Mumbai,PhD,Operations,Operations Manager,29-10-2016,8,52100.0,Good,2,Active
+EMP0721,Divya Rao,22,Female,Kolkata,Bachelor's,Finance,Accountant,28-03-2019,5,93000.0,Excellent,26,Active
+EMP0722,Amit Sharma,22,Male,Chennai,Bachelor's,Marketing,Content Strategist,17-11-2023,1,43600.0,Average,6,Terminated
+EMP0723,Saranya Patel,52,Female,Delhi,Master's,Marketing,SEO Specialist,25-09-2017,7,,Average,3,Terminated
+EMP0724,Divya Singh,31,Female,Mumbai,Bachelor's,Customer Support,Support Lead,07-07-2017,7,33300.0,Poor,11,Active
+EMP0725,Sowmya Menon,53,Female,Chennai,Master's,Operations,Operations Analyst,27-03-2016,8,50400.0,Average,19,Active
+EMP0726,Siddharth Kumar,33,Male,Hyderabad,Diploma,Finance,Accountant,12-12-2020,4,90800.0,Good,4,Terminated
+EMP0727,Meera Menon,53,Female,Kolkata,PhD,Engineering,DevOps Engineer,23-12-2017,7,147800.0,Excellent,20,Active
+EMP0728,Aishwarya Verma,26,Female,Chennai,Bachelor's,Customer Support,Support Lead,24-06-2021,3,59000.0,Average,10,Active
+EMP0729,Meera Iyer,52,Female,Mumbai,Diploma,HR,Payroll Specialist,30-09-2021,3,75300.0,Good,12,Terminated
+EMP0730,Shreya Singh,46,Female,Chennai,Bachelor's,Customer Support,Support Agent,07-07-2021,3,57400.0,Good,7,Terminated
+EMP0731,Rajesh Singh,29,Male,Mumbai,Bachelor's,HR,Recruiter,01-12-2018,6,58400.0,Average,26,Active
+EMP0732,Ananya Rajan,25,Female,Hyderabad,Master's,Customer Support,Support Agent,25-04-2016,8,44600.0,Excellent,11,Terminated
+EMP0733,Manoj Bose,23,Male,Chennai,Master's,Finance,Accountant,05-02-2019,5,61800.0,Good,18,Active
+EMP0734,Manoj Rao,52,Male,Chennai,Diploma,Sales,Account Manager,07-02-2023,1,58500.0,Excellent,4,Active
+EMP0735,Sanjay Patel,49,Male,Mumbai,Diploma,Engineering,QA Engineer,19-03-2021,3,146300.0,Average,13,Terminated
+EMP0736,Sanjay Reddy,47,Male,Hyderabad,Bachelor's,Sales,Sales Manager,15-06-2017,7,66800.0,Excellent,15,Terminated
+EMP0737,Sneha Kumar,49,Female,Delhi,Master's,Customer Support,Support Lead,10-01-2018,6,36400.0,Excellent,24,Active
+EMP0738,Sneha Singh,35,Female,Chennai,Bachelor's,Engineering,Software Engineer,26-06-2023,1,91400.0,Good,7,Terminated
+EMP0739,Deepak Verma,25,Male,Hyderabad,PhD,HR,HR Executive,17-01-2016,8,54400.0,Average,16,Active
+EMP0740,Sneha Rao,43,Female,Delhi,Diploma,Operations,Operations Analyst,25-04-2023,1,63700.0,Good,25,Active
+EMP0741,Suresh Patel,27,Male,Mumbai,Bachelor's,Sales,Business Development Rep,21-01-2023,1,51100.0,Good,30,Terminated
+EMP0742,Pooja Verma,40,Female,Kolkata,PhD,Sales,Account Manager,28-12-2021,3,95200.0,Excellent,21,Terminated
+EMP0743,Rahul Das,28,Male,Chennai,Bachelor's,Operations,Operations Manager,07-08-2016,8,89300.0,Excellent,14,Active
+EMP0744,Vikram Nair,44,Male,Hyderabad,Bachelor's,Finance,Finance Manager,19-10-2015,9,81100.0,Poor,8,Active
+EMP0745,Vikram Das,45,Male,Bangalore,PhD,HR,HR Executive,01-07-2019,5,65700.0,Good,16,Active
+EMP0746,Divya Pillai,38,Female,Kolkata,Bachelor's,HR,Payroll Specialist,17-12-2021,3,,Good,17,Terminated
+EMP0747,Lakshmi Patel,26,Female,Hyderabad,Master's,Finance,Auditor,10-05-2019,5,109900.0,Excellent,14,Active
+EMP0748,Divya Sharma,47,Female,Bangalore,Diploma,Sales,Sales Executive,28-03-2017,7,69500.0,Excellent,19,Active
+EMP0749,Divya Nair,31,Female,Chennai,Diploma,HR,HR Executive,19-08-2016,8,79500.0,Average,19,Resigned
+EMP0750,Revathi Reddy,25,Female,Bangalore,Master's,HR,Recruiter,04-04-2015,9,96800.0,Poor,20,Active
+EMP0751,Lakshmi Sharma,48,Female,Chennai,Master's,Marketing,Marketing Manager,05-07-2022,2,95600.0,Good,28,Active
+EMP0752,Sneha Rajan,52,Female,Pune,Diploma,Marketing,Marketing Manager,02-01-2021,3,82600.0,,18,Active
+EMP0753,Vikram Rao,31,Male,Hyderabad,PhD,Operations,Logistics Coordinator,13-06-2022,2,86300.0,Excellent,29,Active
+EMP0754,Amit Pillai,55,Male,Delhi,Bachelor's,HR,HR Manager,20-01-2020,4,45400.0,Poor,3,Terminated
+EMP0755,Arun Rao,46,Male,Kolkata,Master's,Finance,Accountant,26-11-2018,6,,Excellent,11,Active
+EMP0756,Pradeep Mehta,48,Male,Kolkata,Diploma,Operations,Operations Manager,11-12-2018,6,62700.0,Poor,10,Resigned
+EMP0757,Meera Patel,49,Female,Delhi,Diploma,Finance,Accountant,13-03-2018,6,108100.0,Average,30,Terminated
+EMP0758,Amit Bose,23,Male,Hyderabad,Diploma,Engineering,Software Engineer,29-02-2016,8,129300.0,Excellent,16,Terminated
+EMP0759,Saranya Reddy,51,Female,Kolkata,Diploma,Sales,Sales Manager,13-04-2016,8,59500.0,Excellent,29,Active
+EMP0760,Priya Iyer,54,Female,Mumbai,PhD,Customer Support,Support Agent,01-01-2018,7,50200.0,Poor,0,Terminated
+EMP0761,Arjun Patel,55,Male,Delhi,PhD,Customer Support,Support Lead,04-10-2018,6,46200.0,Poor,12,Active
+EMP0762,Amit Menon,30,Male,Mumbai,Diploma,Finance,Auditor,02-03-2023,1,64100.0,Average,13,Resigned
+EMP0763,Sanjay Sharma,47,Male,Chennai,PhD,Operations,Logistics Coordinator,14-03-2021,3,43900.0,Good,0,Active
+EMP0764,Arjun Das,27,Male,Pune,Diploma,Operations,Logistics Coordinator,14-04-2015,9,85600.0,Poor,24,Terminated
+EMP0765,Suresh Rajan,46,Male,Pune,PhD,Finance,Accountant,24-05-2022,2,48900.0,Excellent,0,Active
+EMP0766,Vikram Mehta,28,Male,Hyderabad,Master's,Finance,Financial Analyst,02-03-2018,6,79600.0,Excellent,27,Active
+EMP0767,Divya Mehta,48,Female,Bangalore,Bachelor's,Customer Support,Support Agent,15-06-2020,4,33700.0,Poor,20,Active
+EMP0768,Suresh Kumar,29,Male,Delhi,PhD,Sales,Sales Executive,21-11-2018,6,77300.0,Excellent,23,Active
+EMP0769,Sanjay Kumar,35,Male,Mumbai,PhD,Finance,Accountant,15-04-2016,8,72900.0,Average,2,Active
+EMP0770,Kavya Mehta,44,Female,Hyderabad,PhD,Sales,Sales Executive,28-03-2020,4,89900.0,Poor,29,Resigned
+EMP0771,Lakshmi Sharma,32,Female,Delhi,Master's,Finance,Finance Manager,05-02-2023,1,105300.0,Poor,23,Active
+EMP0772,Deepak Reddy,44,Male,Delhi,PhD,HR,Recruiter,04-02-2022,2,37100.0,Good,8,Active
+EMP0773,Lakshmi Kumar,42,Female,Mumbai,Diploma,Engineering,Senior Engineer,14-11-2023,1,75600.0,Good,21,Active
+EMP0774,Divya Kumar,43,Female,Chennai,Master's,Marketing,Marketing Analyst,21-03-2020,4,76800.0,Good,12,Resigned
+EMP0775,Vikram Singh,48,Male,Chennai,Diploma,Marketing,Marketing Analyst,25-07-2018,6,95200.0,Good,25,Active
+EMP0776,Lakshmi Sharma,32,Female,Chennai,PhD,Engineering,QA Engineer,18-08-2021,3,103100.0,Excellent,20,Active
+EMP0777,Siddharth Mehta,47,Male,Chennai,Bachelor's,Marketing,Content Strategist,25-12-2020,4,71900.0,Average,2,Terminated
+EMP0778,Aishwarya Nair,44,Female,Chennai,Diploma,Marketing,SEO Specialist,23-11-2015,9,81700.0,Poor,12,Resigned
+EMP0779,Saranya Pillai,28,Female,Bangalore,Bachelor's,Engineering,DevOps Engineer,06-07-2017,7,59900.0,Good,27,Active
+EMP0780,Vikram Rajan,22,Male,Bangalore,Bachelor's,Operations,Operations Manager,29-11-2017,7,85600.0,Excellent,2,Active
+EMP0781,Kavya Rao,51,Female,Hyderabad,Bachelor's,Sales,Sales Manager,01-06-2016,8,62400.0,Poor,21,Terminated
+EMP0782,Sowmya Mehta,52,Female,Delhi,Master's,Marketing,SEO Specialist,12-01-2016,8,61100.0,Excellent,26,Active
+EMP0783,Pradeep Sharma,25,Male,Mumbai,Master's,Engineering,QA Engineer,23-02-2015,9,146400.0,Poor,15,Active
+EMP0784,Revathi Nair,31,Female,Kolkata,Bachelor's,Operations,Operations Manager,16-06-2016,8,54300.0,Poor,19,Active
+EMP0785,Vikram Nair,41,Male,Chennai,Bachelor's,HR,Recruiter,26-08-2016,8,66000.0,Excellent,28,Active
+EMP0786,Sowmya Singh,38,Female,Mumbai,Bachelor's,HR,HR Manager,04-03-2021,3,39200.0,Poor,12,Active
+EMP0787,Manoj Nair,25,Male,Hyderabad,Diploma,Marketing,Marketing Analyst,18-03-2023,1,63600.0,Average,5,Active
+EMP0788,Shreya Reddy,37,Female,Bangalore,Bachelor's,Engineering,Software Engineer,18-06-2017,7,69400.0,Excellent,7,Resigned
+EMP0789,Siddharth Das,47,Male,Mumbai,Diploma,Operations,Logistics Coordinator,29-05-2019,5,41400.0,Average,5,Active
+EMP0790,Aishwarya Das,28,Female,Bangalore,Master's,Marketing,Marketing Analyst,23-08-2020,4,102200.0,Poor,27,Terminated
+EMP0791,Sowmya Sharma,43,Female,Bangalore,Diploma,Sales,Sales Manager,03-08-2016,8,102300.0,Poor,0,Active
+EMP0792,Rahul Pillai,44,Male,Chennai,Diploma,Customer Support,Support Agent,16-07-2021,3,29600.0,Good,1,Active
+EMP0793,Saranya Rajan,31,Female,Pune,Bachelor's,Finance,Accountant,14-02-2016,8,89400.0,Poor,11,Active
+EMP0794,Kavya Iyer,44,Female,Bangalore,PhD,HR,HR Executive,18-12-2022,2,55000.0,Poor,21,Active
+EMP0795,Arun Bose,44,Male,Mumbai,Diploma,Sales,Sales Manager,07-05-2015,9,66200.0,Poor,23,Active
+EMP0796,Sowmya Sharma,55,Female,Hyderabad,Master's,Marketing,Marketing Manager,22-12-2017,7,107900.0,Average,18,Active
+EMP0797,Ananya Kumar,29,Female,Chennai,Diploma,Finance,Finance Manager,02-12-2023,1,101300.0,Average,0,Active
+EMP0798,Sowmya Patel,32,Female,Hyderabad,PhD,Finance,Finance Manager,17-06-2020,4,80300.0,Average,1,Active
+EMP0799,Arjun Mehta,49,Male,Mumbai,PhD,Marketing,Marketing Analyst,28-05-2022,2,90700.0,Excellent,11,Active
+EMP0800,Vikram Rao,34,Male,Hyderabad,Diploma,Marketing,Content Strategist,25-07-2021,3,43600.0,Good,29,Active
+EMP0801,Lakshmi Reddy,41,Female,Mumbai,PhD,Engineering,DevOps Engineer,10-12-2016,8,135000.0,Average,21,Resigned
+EMP0802,Shreya Rajan,27,Female,Kolkata,PhD,Marketing,SEO Specialist,10-05-2021,3,80500.0,Good,28,Active
+EMP0803,Aishwarya Iyer,51,Female,Chennai,PhD,Finance,Finance Manager,18-10-2019,5,108000.0,Poor,29,Active
+EMP0804,Divya Verma,37,Female,Kolkata,PhD,Sales,Account Manager,05-06-2016,8,88600.0,Average,27,Active
+EMP0805,Manoj Verma,51,Male,Delhi,Bachelor's,Customer Support,Customer Success Manager,13-12-2015,9,38100.0,Excellent,3,Active
+EMP0806,Saranya Kumar,54,Female,Pune,Bachelor's,Engineering,Tech Lead,13-11-2022,2,80000.0,Good,30,Resigned
+EMP0807,Suresh Pillai,53,Male,Chennai,Master's,Marketing,Marketing Analyst,14-04-2016,8,43400.0,Good,16,Resigned
+EMP0808,Priya Bose,47,Female,Kolkata,Bachelor's,Finance,Auditor,13-05-2016,8,89900.0,Poor,7,Active
+EMP0809,Saranya Pillai,49,Female,Pune,Master's,Finance,Financial Analyst,18-02-2022,2,44600.0,Good,7,Terminated
+EMP0810,Manoj Mehta,28,Male,Pune,Diploma,Marketing,SEO Specialist,13-02-2019,5,84100.0,Poor,25,Active
+EMP0811,Sneha Kumar,29,Female,Pune,Diploma,Marketing,Marketing Manager,15-02-2015,9,83100.0,Excellent,28,Terminated
+EMP0812,Sneha Mehta,39,Female,Pune,Bachelor's,Operations,Operations Manager,10-10-2016,8,65600.0,Good,16,Active
+EMP0813,Rajesh Pillai,43,Male,Bangalore,Diploma,Operations,Logistics Coordinator,08-01-2023,1,82300.0,Average,29,Terminated
+EMP0814,Lakshmi Mehta,54,Female,Delhi,PhD,Finance,Accountant,14-06-2016,8,96100.0,Average,26,Resigned
+EMP0815,Karthik Sharma,53,Male,Mumbai,Diploma,Operations,Operations Analyst,18-08-2018,6,85600.0,Good,23,Active
+EMP0816,Bhavana Sharma,38,Female,Delhi,Bachelor's,Engineering,Tech Lead,03-06-2015,9,154100.0,Poor,20,Active
+EMP0817,Divya Rao,30,Female,Bangalore,Master's,HR,Payroll Specialist,12-03-2017,7,57100.0,Poor,7,Terminated
+EMP0818,Vikram Das,35,Male,Delhi,Bachelor's,Engineering,Software Engineer,29-07-2016,8,60600.0,Poor,27,Resigned
+EMP0819,Ananya Bose,54,Female,Hyderabad,PhD,Sales,Business Development Rep,31-12-2018,6,85400.0,Good,13,Active
+EMP0820,Rahul Verma,28,Male,Mumbai,Bachelor's,Finance,Finance Manager,04-08-2020,4,72600.0,Average,26,Active
+EMP0821,Lakshmi Rao,32,Female,Delhi,PhD,Marketing,Marketing Analyst,03-11-2015,9,85100.0,Good,16,Resigned
+EMP0822,Deepak Mehta,24,Male,Mumbai,PhD,Marketing,Marketing Analyst,23-09-2019,5,56600.0,Average,6,Active
+EMP0823,Karthik Mehta,24,Male,Hyderabad,PhD,Engineering,Tech Lead,17-10-2015,9,120100.0,Excellent,30,Resigned
+EMP0824,Arjun Mehta,44,Male,Chennai,Diploma,Finance,Accountant,10-05-2020,4,83600.0,Excellent,24,Active
+EMP0825,Sowmya Pillai,52,Female,Pune,Bachelor's,Operations,Operations Analyst,05-05-2019,5,86500.0,Good,13,Active
+EMP0826,Siddharth Das,34,Male,Delhi,PhD,Marketing,SEO Specialist,24-11-2019,5,43700.0,Good,0,Active
+EMP0827,Amit Kumar,37,Male,Bangalore,Bachelor's,Customer Support,Customer Success Manager,10-11-2015,9,35500.0,Poor,1,Active
+EMP0828,Suresh Patel,52,Male,Mumbai,Bachelor's,Finance,Auditor,13-05-2022,2,51400.0,Average,15,Resigned
+EMP0829,Manoj Rao,40,Male,Delhi,Master's,Marketing,SEO Specialist,27-11-2020,4,97700.0,Average,16,Terminated
+EMP0830,Aishwarya Das,27,Female,Delhi,Master's,HR,HR Manager,15-07-2016,8,71900.0,Average,6,Terminated
+EMP0831,Arjun Rajan,51,Male,Delhi,Bachelor's,Operations,Operations Manager,29-03-2015,9,67800.0,Average,12,Active
+EMP0832,Suresh Bose,53,Male,Mumbai,Bachelor's,Finance,Auditor,17-04-2019,5,97500.0,Excellent,12,Active
+EMP0833,Nikhil Nair,44,Male,Mumbai,Bachelor's,Engineering,Tech Lead,29-10-2021,3,,Average,24,Resigned
+EMP0834,Saranya Reddy,25,Female,Hyderabad,Bachelor's,Customer Support,Customer Success Manager,16-03-2021,3,56400.0,Average,13,Resigned
+EMP0835,Sneha Reddy,30,Female,Kolkata,Bachelor's,HR,Recruiter,23-02-2018,6,81100.0,Excellent,17,Active
+EMP0836,Deepak Nair,38,Male,Kolkata,Bachelor's,Marketing,SEO Specialist,24-05-2016,8,68400.0,,5,Active
+EMP0837,Manoj Kumar,35,Male,Delhi,Diploma,Marketing,Marketing Manager,28-08-2015,9,78900.0,Average,10,Resigned
+EMP0838,Revathi Verma,53,Female,Pune,Master's,Marketing,SEO Specialist,20-07-2017,7,82300.0,Good,1,Resigned
+EMP0839,Nikhil Singh,42,Male,Chennai,Bachelor's,Customer Support,Support Lead,16-03-2021,3,41800.0,Average,21,Active
+EMP0840,Deepak Rajan,26,Male,Bangalore,Diploma,Marketing,Marketing Analyst,08-04-2016,8,73800.0,Good,18,Active
+EMP0841,Divya Pillai,31,Female,Pune,Bachelor's,HR,HR Manager,30-08-2018,6,77200.0,Average,11,Active
+EMP0842,Rahul Iyer,31,Male,Pune,Bachelor's,Engineering,DevOps Engineer,11-03-2016,8,137300.0,Average,24,Resigned
+EMP0843,Ananya Reddy,24,Female,Delhi,Master's,Customer Support,Customer Success Manager,10-04-2019,5,33400.0,Good,18,Resigned
+EMP0844,Ravi Menon,52,Male,Bangalore,Diploma,Finance,Financial Analyst,22-07-2018,6,80700.0,Average,7,Active
+EMP0845,Manoj Iyer,37,Male,Delhi,Diploma,Operations,Operations Analyst,21-03-2023,1,58100.0,Excellent,16,Active
+EMP0846,Nithya Rajan,36,Female,Bangalore,Master's,HR,Payroll Specialist,11-01-2021,3,50100.0,Good,25,Resigned
+EMP0847,Arun Reddy,53,Male,Hyderabad,Master's,Finance,Accountant,06-01-2017,7,103200.0,Good,8,Active
+EMP0848,Aishwarya Sharma,49,Female,Kolkata,Bachelor's,Sales,Sales Executive,27-09-2022,2,47200.0,Good,16,Resigned
+EMP0849,Sneha Reddy,37,Female,Chennai,PhD,Operations,Logistics Coordinator,02-05-2016,8,61600.0,Excellent,2,Terminated
+EMP0850,Bhavana Reddy,49,Female,Mumbai,PhD,Operations,Operations Manager,01-07-2023,1,63200.0,Good,23,Terminated
+EMP0851,Rahul Menon,45,Male,Pune,Diploma,Engineering,Tech Lead,03-04-2019,5,99000.0,Good,18,Resigned
+EMP0852,Suresh Mehta,55,Male,Mumbai,Diploma,Marketing,Marketing Analyst,14-03-2018,6,63900.0,Average,1,Active
+EMP0853,Arun Singh,28,Male,Hyderabad,PhD,Marketing,SEO Specialist,12-03-2018,6,50300.0,Average,14,Active
+EMP0854,Nithya Verma,39,Female,Delhi,Master's,Engineering,Senior Engineer,29-01-2016,8,90200.0,Good,28,Active
+EMP0855,Arjun Mehta,45,Male,Mumbai,Master's,Customer Support,Support Agent,28-02-2018,6,64900.0,Poor,26,Resigned
+EMP0856,Manoj Menon,38,Male,Kolkata,Bachelor's,HR,Payroll Specialist,14-07-2016,8,64200.0,Excellent,2,Active
+EMP0857,Rajesh Patel,39,Male,Pune,Diploma,Finance,Finance Manager,27-01-2022,2,111000.0,Excellent,10,Terminated
+EMP0858,Siddharth Rao,42,Male,Mumbai,Master's,Customer Support,Customer Success Manager,05-04-2021,3,32700.0,Excellent,18,Active
+EMP0859,Suresh Mehta,33,Male,Kolkata,Diploma,Sales,Business Development Rep,03-03-2018,6,49100.0,,23,Resigned
+EMP0860,Manoj Singh,33,Male,Delhi,Bachelor's,Finance,Accountant,09-09-2019,5,83300.0,Poor,7,Terminated
+EMP0861,Siddharth Nair,40,Male,Hyderabad,Diploma,Customer Support,Support Agent,30-06-2020,4,57600.0,Average,9,Resigned
+EMP0862,Lakshmi Mehta,49,Female,Pune,Bachelor's,Marketing,Content Strategist,22-12-2016,8,74700.0,Excellent,12,Active
+EMP0863,Saranya Verma,48,Female,Chennai,Master's,Customer Support,Support Lead,29-04-2015,9,53500.0,Good,17,Active
+EMP0864,Lakshmi Reddy,49,Female,Mumbai,Diploma,Customer Support,Support Lead,03-12-2017,7,35900.0,Poor,10,Terminated
+EMP0865,Lakshmi Rajan,35,Female,Chennai,Bachelor's,Finance,Accountant,17-11-2021,3,85500.0,Excellent,25,Terminated
+EMP0866,Bhavana Iyer,26,Female,Kolkata,Bachelor's,Customer Support,Customer Success Manager,25-10-2020,4,43800.0,Good,17,Active
+EMP0867,Revathi Patel,48,Female,Kolkata,Master's,Marketing,SEO Specialist,14-03-2021,3,86100.0,Excellent,0,Active
+EMP0868,Revathi Mehta,40,Female,Bangalore,PhD,Engineering,Senior Engineer,10-04-2015,9,96300.0,Good,23,Active
+EMP0869,Sneha Bose,27,Female,Chennai,Bachelor's,Operations,Operations Manager,30-10-2015,9,80900.0,Poor,23,Active
+EMP0870,Vikram Rao,34,Male,Bangalore,PhD,Finance,Auditor,20-10-2023,1,83800.0,Excellent,14,Active
+EMP0871,Lakshmi Nair,36,Female,Delhi,Diploma,HR,HR Executive,16-04-2021,3,52700.0,,16,Terminated
+EMP0872,Aishwarya Reddy,50,Female,Bangalore,Master's,Marketing,Marketing Analyst,24-06-2021,3,40600.0,Good,15,Active
+EMP0873,Sneha Verma,28,Female,Mumbai,Master's,Operations,Operations Analyst,30-04-2017,7,74100.0,Good,12,Active
+EMP0874,Arjun Verma,48,Male,Pune,PhD,HR,HR Manager,22-04-2023,1,53000.0,Excellent,18,Active
+EMP0875,Aishwarya Rajan,53,Female,Hyderabad,Diploma,Customer Support,Customer Success Manager,06-07-2018,6,47400.0,Poor,16,Terminated
+EMP0876,Siddharth Sharma,46,Male,Mumbai,Master's,HR,HR Executive,28-06-2023,1,31700.0,Excellent,14,Active
+EMP0877,Pooja Patel,53,Female,Bangalore,Master's,Operations,Logistics Coordinator,26-05-2023,1,67200.0,Poor,3,Active
+EMP0878,Shreya Iyer,32,Female,Pune,Master's,Finance,Finance Manager,03-04-2018,6,120000.0,Good,11,Resigned
+EMP0879,Ananya Menon,32,Female,Hyderabad,Diploma,Marketing,Content Strategist,10-02-2015,9,68000.0,,2,Active
+EMP0880,Karthik Rao,51,Male,Mumbai,PhD,Engineering,Tech Lead,23-01-2016,8,72200.0,Poor,2,Resigned
+EMP0881,Rajesh Pillai,39,Male,Delhi,PhD,Engineering,Senior Engineer,12-10-2019,5,136600.0,Average,24,Active
+EMP0882,Vikram Das,35,Male,Kolkata,PhD,Sales,Sales Executive,31-12-2016,8,65500.0,Excellent,16,Active
+EMP0883,Nithya Verma,39,Female,Chennai,Diploma,Customer Support,Customer Success Manager,07-05-2017,7,39600.0,Good,29,Active
+EMP0884,Manoj Bose,26,Male,Hyderabad,Bachelor's,Engineering,DevOps Engineer,15-07-2016,8,128300.0,Poor,10,Terminated
+EMP0885,Sanjay Reddy,52,Male,Kolkata,PhD,HR,Payroll Specialist,30-06-2018,6,71100.0,Excellent,6,Resigned
+EMP0886,Aishwarya Patel,50,Female,Hyderabad,Diploma,Customer Support,Support Lead,18-10-2022,2,45200.0,Excellent,20,Resigned
+EMP0887,Saranya Mehta,44,Female,Pune,Diploma,Customer Support,Customer Success Manager,25-05-2017,7,46500.0,Average,0,Active
+EMP0888,Arjun Das,28,Male,Pune,PhD,Marketing,SEO Specialist,05-11-2017,7,71600.0,Average,8,Active
+EMP0889,Kavya Pillai,23,Female,Hyderabad,Diploma,Engineering,Tech Lead,24-10-2021,3,137200.0,Poor,23,Active
+EMP0890,Arjun Iyer,31,Male,Hyderabad,Master's,Engineering,Tech Lead,23-06-2016,8,71700.0,Excellent,20,Active
+EMP0891,Saranya Rajan,23,Female,Pune,PhD,Operations,Logistics Coordinator,15-07-2022,2,54600.0,,30,Resigned
+EMP0892,Lakshmi Bose,25,Female,Bangalore,Bachelor's,Operations,Logistics Coordinator,01-03-2017,7,94800.0,Good,2,Terminated
+EMP0893,Pradeep Singh,22,Male,Hyderabad,PhD,HR,Recruiter,26-01-2018,6,74000.0,Excellent,18,Active
+EMP0894,Divya Sharma,27,Female,Kolkata,Master's,Engineering,Senior Engineer,24-07-2018,6,138200.0,Excellent,0,Active
+EMP0895,Siddharth Rao,34,Male,Bangalore,Master's,Sales,Account Manager,25-06-2018,6,46200.0,Average,4,Active
+EMP0896,Suresh Menon,40,Male,Bangalore,PhD,Sales,Sales Manager,28-10-2022,2,65900.0,Excellent,18,Active
+EMP0897,Saranya Pillai,24,Female,Hyderabad,Diploma,Operations,Operations Analyst,29-09-2016,8,78600.0,Good,11,Terminated
+EMP0898,Ananya Iyer,39,Female,Hyderabad,Bachelor's,Operations,Logistics Coordinator,03-10-2020,4,84400.0,Average,8,Active
+EMP0899,Manoj Patel,45,Male,Chennai,Diploma,HR,HR Manager,20-05-2022,2,69700.0,Average,20,Terminated
+EMP0900,Arun Mehta,28,Male,Mumbai,Master's,Marketing,SEO Specialist,06-01-2019,5,,Poor,24,Resigned
+EMP0901,Nithya Das,47,Female,Bangalore,Diploma,Operations,Operations Manager,24-09-2017,7,60400.0,Average,15,Resigned
+EMP0902,Amit Menon,48,Male,Chennai,Diploma,Finance,Financial Analyst,06-09-2023,1,77000.0,Poor,5,Resigned
+EMP0903,Deepak Verma,43,Male,Hyderabad,Bachelor's,Sales,Sales Manager,06-01-2016,8,61600.0,Average,5,Active
+EMP0904,Siddharth Patel,27,Male,Pune,Master's,Marketing,SEO Specialist,25-08-2017,7,97600.0,Poor,7,Active
+EMP0905,Priya Mehta,28,Female,Pune,Diploma,Sales,Account Manager,02-03-2021,3,83900.0,Good,12,Active
+EMP0906,Arun Patel,47,Male,Hyderabad,PhD,Marketing,Content Strategist,05-03-2018,6,100000.0,Poor,17,Resigned
+EMP0907,Karthik Menon,37,Male,Delhi,PhD,Finance,Accountant,23-01-2019,5,92200.0,Excellent,24,Resigned
+EMP0908,Rahul Mehta,35,Male,Mumbai,PhD,Sales,Sales Executive,19-11-2019,5,47100.0,Poor,13,Terminated
+EMP0909,Priya Nair,32,Female,Bangalore,Diploma,HR,Recruiter,26-08-2022,2,65300.0,Poor,21,Active
+EMP0910,Revathi Verma,42,Female,Hyderabad,Master's,Engineering,Senior Engineer,11-06-2021,3,120300.0,Poor,20,Active
+EMP0911,Suresh Reddy,50,Male,Bangalore,PhD,Marketing,Marketing Analyst,04-10-2023,1,68000.0,Average,3,Resigned
+EMP0912,Saranya Pillai,22,Female,Kolkata,PhD,Engineering,Senior Engineer,08-12-2022,2,129400.0,Good,19,Resigned
+EMP0913,Manoj Nair,53,Male,Hyderabad,Diploma,Engineering,Software Engineer,12-02-2019,5,65200.0,Average,10,Active
+EMP0914,Sanjay Nair,44,Male,Chennai,Diploma,Sales,Account Manager,13-03-2015,9,74800.0,Average,19,Terminated
+EMP0915,Ananya Patel,28,Female,Bangalore,Master's,Engineering,Tech Lead,24-02-2023,1,70800.0,Poor,11,Active
+EMP0916,Siddharth Bose,55,Male,Mumbai,Diploma,Customer Support,Customer Success Manager,16-06-2015,9,40500.0,Average,19,Active
+EMP0917,Arun Singh,43,Male,Bangalore,PhD,Operations,Operations Analyst,27-09-2019,5,59000.0,Good,23,Terminated
+EMP0918,Divya Verma,41,Female,Hyderabad,Master's,Sales,Account Manager,14-10-2022,2,88600.0,Average,6,Resigned
+EMP0919,Suresh Singh,47,Male,Mumbai,Master's,Operations,Operations Analyst,09-08-2022,2,50800.0,Excellent,0,Active
+EMP0920,Kavya Mehta,28,Female,Chennai,Master's,Finance,Finance Manager,09-07-2017,7,56000.0,Average,19,Active
+EMP0921,Nithya Reddy,43,Female,Bangalore,Diploma,Operations,Logistics Coordinator,02-05-2020,4,68600.0,Average,11,Active
+EMP0922,Ananya Singh,46,Female,Hyderabad,PhD,Operations,Operations Analyst,09-07-2019,5,41400.0,Excellent,17,Terminated
+EMP0923,Kavya Nair,50,Female,Bangalore,Diploma,Customer Support,Support Lead,02-05-2015,9,51200.0,Good,18,Resigned
+EMP0924,Amit Nair,37,Male,Hyderabad,Diploma,Finance,Auditor,10-01-2021,3,61100.0,Excellent,6,Active
+EMP0925,Sneha Bose,48,Female,Kolkata,PhD,Sales,Business Development Rep,05-06-2023,1,50600.0,Average,11,Active
+EMP0926,Shreya Singh,36,Female,Kolkata,Diploma,Finance,Auditor,19-07-2020,4,105200.0,,5,Active
+EMP0927,Revathi Mehta,28,Female,Mumbai,Diploma,Operations,Operations Analyst,04-07-2021,3,,Poor,20,Active
+EMP0928,Deepak Das,23,Male,Chennai,PhD,Operations,Operations Manager,02-11-2021,3,48900.0,Poor,30,Terminated
+EMP0929,Shreya Singh,32,Female,Mumbai,Diploma,Customer Support,Support Agent,20-02-2019,5,45000.0,Poor,10,Terminated
+EMP0930,Karthik Das,37,Male,Kolkata,Diploma,HR,Payroll Specialist,17-09-2017,7,51700.0,Excellent,10,Resigned
+EMP0931,Manoj Rao,24,Male,Bangalore,Diploma,Engineering,Software Engineer,29-10-2020,4,116800.0,Excellent,28,Active
+EMP0932,Manoj Mehta,25,Male,Delhi,PhD,Customer Support,Customer Success Manager,20-06-2019,5,33800.0,Poor,20,Terminated
+EMP0933,Vikram Patel,29,Male,Mumbai,Master's,Customer Support,Support Lead,10-02-2019,5,61300.0,Average,25,Active
+EMP0934,Sowmya Rao,53,Female,Hyderabad,Master's,Engineering,QA Engineer,28-06-2023,1,85300.0,Average,10,Terminated
+EMP0935,Nithya Kumar,31,Female,Bangalore,PhD,Customer Support,Support Agent,17-04-2015,9,50800.0,Average,9,Terminated
+EMP0936,Pooja Rao,31,Female,Pune,Master's,HR,HR Manager,23-08-2016,8,,Poor,7,Active
+EMP0937,Sneha Das,45,Female,Mumbai,Diploma,Engineering,DevOps Engineer,07-05-2020,4,134500.0,Average,18,Terminated
+EMP0938,Lakshmi Bose,55,Female,Chennai,Diploma,HR,Recruiter,19-12-2016,8,71900.0,Excellent,10,Terminated
+EMP0939,Suresh Das,29,Male,Kolkata,Master's,Customer Support,Customer Success Manager,31-12-2018,6,66300.0,Excellent,26,Terminated
+EMP0940,Pradeep Rajan,47,Male,Delhi,Bachelor's,Marketing,Marketing Analyst,11-09-2018,6,72100.0,Average,27,Resigned
+EMP0941,Manoj Das,37,Male,Pune,PhD,Finance,Accountant,10-12-2023,1,65900.0,Good,22,Active
+EMP0942,Shreya Nair,26,Female,Mumbai,Master's,Engineering,Senior Engineer,10-11-2020,4,92200.0,Good,18,Active
+EMP0943,Sanjay Menon,42,Male,Hyderabad,Bachelor's,Customer Support,Support Agent,15-03-2017,7,61500.0,Poor,6,Active
+EMP0944,Kavya Das,49,Female,Kolkata,Bachelor's,Engineering,Tech Lead,28-01-2023,1,109800.0,Good,20,Resigned
+EMP0945,Suresh Verma,53,Male,Bangalore,Master's,HR,HR Manager,08-09-2018,6,72200.0,Average,8,Terminated
+EMP0946,Sowmya Singh,50,Female,Delhi,Bachelor's,Finance,Finance Manager,27-06-2023,1,65400.0,Excellent,15,Active
+EMP0947,Sowmya Nair,43,Female,Delhi,Master's,Engineering,QA Engineer,03-03-2017,7,71100.0,Good,9,Active
+EMP0948,Nikhil Nair,31,Male,Delhi,PhD,Finance,Accountant,02-10-2016,8,75600.0,Good,21,Active
+EMP0949,Sowmya Das,39,Female,Bangalore,Master's,Customer Support,Support Lead,12-12-2017,7,63800.0,Average,10,Active
+EMP0950,Pooja Nair,48,Female,Pune,Bachelor's,HR,Payroll Specialist,20-07-2023,1,57100.0,Poor,25,Active
+EMP0951,Priya Bose,35,Female,Hyderabad,PhD,Operations,Operations Analyst,22-04-2018,6,92100.0,Excellent,25,Active
+EMP0952,Amit Rajan,39,Male,Hyderabad,Bachelor's,Finance,Auditor,01-11-2015,9,79300.0,Average,30,Terminated
+EMP0953,Amit Pillai,37,Male,Chennai,PhD,HR,Payroll Specialist,21-10-2021,3,72200.0,Excellent,20,Active
+EMP0954,Bhavana Nair,30,Female,Delhi,Bachelor's,Engineering,QA Engineer,22-08-2018,6,154100.0,Good,9,Active
+EMP0955,Ananya Iyer,55,Female,Pune,PhD,Finance,Finance Manager,25-09-2022,2,44400.0,Excellent,23,Terminated
+EMP0956,Aishwarya Menon,42,Female,Pune,Diploma,Sales,Sales Manager,21-07-2017,7,73900.0,Average,22,Active
+EMP0957,Rahul Sharma,49,Male,Bangalore,Diploma,Operations,Operations Manager,15-06-2020,4,84700.0,Excellent,0,Resigned
+EMP0958,Revathi Singh,43,Female,Kolkata,Bachelor's,HR,HR Manager,28-03-2023,1,36600.0,Excellent,3,Resigned
+EMP0959,Deepak Menon,26,Male,Bangalore,Diploma,HR,Recruiter,08-02-2018,6,69100.0,Good,2,Terminated
+EMP0960,Shreya Verma,49,Female,Kolkata,Bachelor's,Operations,Logistics Coordinator,03-07-2019,5,,Excellent,12,Resigned
+EMP0961,Sneha Nair,42,Female,Kolkata,Diploma,Customer Support,Support Agent,01-05-2022,2,41500.0,Average,18,Terminated
+EMP0962,Suresh Patel,24,Male,Mumbai,Master's,Engineering,Software Engineer,21-01-2021,3,97600.0,Average,21,Active
+EMP0963,Kavya Rajan,23,Female,Kolkata,Master's,Sales,Account Manager,06-12-2019,5,49400.0,Excellent,23,Active
+EMP0964,Manoj Mehta,35,Male,Delhi,Diploma,HR,Recruiter,14-08-2021,3,40200.0,Good,23,Resigned
+EMP0965,Vikram Mehta,44,Male,Bangalore,PhD,Operations,Logistics Coordinator,28-08-2019,5,47200.0,Excellent,15,Resigned
+EMP0966,Priya Kumar,47,Female,Kolkata,Bachelor's,HR,Payroll Specialist,23-12-2018,6,60400.0,Excellent,20,Active
+EMP0967,Nikhil Pillai,52,Male,Mumbai,Bachelor's,Customer Support,Support Lead,30-01-2018,6,,Good,18,Active
+EMP0968,Pradeep Mehta,25,Male,Hyderabad,Master's,Customer Support,Support Agent,19-04-2023,1,45500.0,Poor,5,Active
+EMP0969,Pradeep Verma,33,Male,Bangalore,PhD,Customer Support,Customer Success Manager,24-03-2016,8,40100.0,Poor,12,Active
+EMP0970,Nithya Iyer,43,Female,Delhi,Bachelor's,Engineering,Software Engineer,11-04-2020,4,57700.0,Poor,12,Active
+EMP0971,Rahul Sharma,36,Male,Hyderabad,Bachelor's,Engineering,DevOps Engineer,16-09-2019,5,62300.0,Poor,27,Active
+EMP0972,Suresh Mehta,30,Male,Hyderabad,PhD,HR,HR Manager,12-05-2022,2,67900.0,Excellent,23,Active
+EMP0973,Karthik Singh,36,Male,Delhi,Bachelor's,Sales,Sales Manager,03-05-2023,1,43200.0,Poor,3,Active
+EMP0974,Meera Rao,30,Female,Pune,PhD,HR,HR Manager,25-09-2019,5,63800.0,Good,29,Resigned
+EMP0975,Sowmya Kumar,33,Female,Bangalore,Bachelor's,Customer Support,Support Agent,08-08-2016,8,35100.0,Good,0,Active
+EMP0976,Ananya Pillai,47,Female,Hyderabad,Diploma,Customer Support,Customer Success Manager,29-05-2017,7,67100.0,Average,3,Resigned
+EMP0977,Meera Menon,43,Female,Kolkata,Diploma,Sales,Account Manager,29-08-2023,1,72400.0,Excellent,10,Terminated
+EMP0978,Lakshmi Pillai,30,Female,Pune,Bachelor's,Engineering,Tech Lead,19-07-2017,7,115000.0,Excellent,9,Resigned
+EMP0979,Lakshmi Singh,33,Female,Mumbai,Diploma,Engineering,Tech Lead,23-09-2020,4,78700.0,Good,23,Active
+EMP0980,Deepak Bose,45,Male,Chennai,Master's,Finance,Financial Analyst,12-10-2022,2,111300.0,Average,21,Active
+EMP0981,Ravi Menon,31,Male,Hyderabad,Diploma,Customer Support,Customer Success Manager,08-04-2017,7,47400.0,Poor,28,Active
+EMP0982,Pooja Iyer,22,Female,Pune,Bachelor's,Sales,Account Manager,26-10-2017,7,92900.0,Average,19,Active
+EMP0983,Sneha Patel,37,Female,Delhi,Diploma,HR,Recruiter,26-10-2023,1,42300.0,Poor,6,Active
+EMP0984,Suresh Patel,31,Male,Chennai,Master's,HR,HR Executive,22-12-2019,5,48700.0,Average,20,Active
+EMP0985,Amit Pillai,36,Male,Chennai,Diploma,Finance,Auditor,08-05-2018,6,66000.0,Poor,28,Active
+EMP0986,Bhavana Nair,38,Female,Pune,Bachelor's,Engineering,QA Engineer,11-01-2022,2,113900.0,Good,27,Terminated
+EMP0987,Sanjay Sharma,45,Male,Chennai,Master's,Engineering,Tech Lead,16-06-2022,2,118700.0,Poor,20,Active
+EMP0988,Bhavana Nair,43,Female,Chennai,Diploma,Operations,Logistics Coordinator,24-06-2022,2,86800.0,Average,3,Active
+EMP0989,Ananya Das,28,Female,Delhi,Diploma,HR,HR Manager,15-04-2021,3,74700.0,Poor,27,Resigned
+EMP0990,Deepak Bose,28,Male,Pune,Bachelor's,Customer Support,Customer Success Manager,26-04-2016,8,50500.0,Poor,23,Active
+EMP0991,Saranya Mehta,47,Female,Pune,Diploma,Finance,Financial Analyst,03-07-2022,2,45200.0,Good,30,Active
+EMP0992,Revathi Kumar,38,Female,Hyderabad,PhD,Operations,Operations Manager,29-08-2022,2,55000.0,Good,25,Active
+EMP0993,Revathi Verma,42,Female,Bangalore,Diploma,Sales,Sales Manager,13-06-2023,1,58700.0,Poor,11,Active
+EMP0994,Rajesh Bose,27,Male,Mumbai,Diploma,Marketing,Marketing Analyst,05-07-2018,6,84900.0,Good,8,Active
+EMP0995,Revathi Mehta,32,Female,Pune,PhD,Marketing,Content Strategist,07-03-2015,9,50300.0,Average,20,Resigned
+EMP0996,Arun Das,34,Male,Mumbai,Bachelor's,Operations,Operations Analyst,06-01-2016,8,90400.0,Poor,22,Active
+EMP0997,Siddharth Reddy,27,Male,Mumbai,PhD,Engineering,DevOps Engineer,09-07-2017,7,112100.0,Good,21,Resigned
+EMP0998,Ravi Rao,36,Male,Bangalore,Diploma,Sales,Sales Manager,07-04-2022,2,90100.0,Good,7,Active
+EMP0999,Saranya Mehta,48,Female,Bangalore,Master's,HR,Recruiter,25-10-2020,4,73300.0,Poor,22,Terminated
+EMP1000,Lakshmi Iyer,42,Female,Mumbai,PhD,Marketing,Content Strategist,12-11-2015,9,87400.0,Average,25,Terminated
+EMP10001,Lakshmi Iyer,42,Female,Mumbai,PhD,Marketing,Content Strategist,12-11-2015,9,87400.0,5,25,Terminated
