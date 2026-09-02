@@ -1,15 +1,38 @@
 # Employee Management System
 
-A Python-based Employee Management System with a Tkinter GUI.
+A desktop-based Employee Management System developed using Python and Tkinter.
 
 ## Features
+
 - Add Employee
+- View Employee Records
+- Search Employee
 - Update Employee
 - Delete Employee
-- Search Employee
-- View Employee Records
+- Employee Data Analysis
+- Data Visualization
 
-## Tools Used
+## Technologies Used
+
 - Python
 - Tkinter
-- Visual Studio Code
+- Pandas
+- Matplotlib
+- CSV
+
+## Dataset
+
+The project uses a sample employee dataset containing 1,000 employee records and 14 attributes.
+
+## Project Structure
+
+- main.py
+- employee_management.py
+- data_analysis.py
+- sample kaggle data.csv
+
+## Author
+
+Vivek Handal
+
+GitHub: https://github.com/vivekhandal0981
